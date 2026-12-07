@@ -1,0 +1,41 @@
+name: Restore database from backup
+
+# Запускается вручную: Actions → Restore database from backup → Run workflow.
+# ЗАМЕНЯЕТ текущую базу содержимым backups/db.json из выбранного коммита.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'Коммит/ветка с нужным бэкапом (по умолчанию — последний)'
+        required: false
+        default: 'main'
+      confirm:
+        description: 'Напиши RESTORE, чтобы подтвердить замену базы'
+        required: true
+
+jobs:
+  restore:
+    if: ${{ github.event.inputs.confirm == 'RESTORE' }}
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Take backup file from the chosen commit
+        run: git fetch --depth=200 origin "${{ github.event.inputs.ref }}" && git show FETCH_HEAD:backups/db.json > /tmp/db.json
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build SQL
+        run: node scripts/backup-to-sql.mjs /tmp/db.json > /tmp/restore.sql && wc -l /tmp/restore.sql
+
+      - name: Restore into D1
+        working-directory: worker
+        run: |
+          npm install --no-audit --no-fund
+          npx wrangler d1 execute ielts-vocab --remote --file ../db/schema.sql
+          npx wrangler d1 execute ielts-vocab --remote --file /tmp/restore.sql

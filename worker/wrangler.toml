@@ -1,0 +1,21 @@
+name = "ielts-vocab"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# Фронтенд (папка web) раздаётся этим же Worker'ом — один адрес, без CORS.
+[assets]
+directory = "../web"
+binding = "ASSETS"
+
+# Ежедневное напоминание в 17:00 UTC. Меняй под себя.
+[triggers]
+crons = ["0 17 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ielts-vocab"
+# ID базы D1 (не секрет).
+database_id = "00000000-0000-0000-0000-000000000000"  # впиши свой
+
+# Остальное (BOT_TOKEN, ALLOWED_IDS, APP_URL, WEBHOOK_SECRET, BACKUP_TOKEN)
+# не хранится в коде — GitHub Actions передаёт это из секретов репозитория.

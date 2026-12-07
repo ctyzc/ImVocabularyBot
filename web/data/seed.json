@@ -1,0 +1,5121 @@
+{
+ "labels": {
+  "awl1": "AWL · Sublist 1",
+  "academic": "Academic (Writing 7+)",
+  "env": "Environment",
+  "edu": "Education",
+  "tech": "Technology",
+  "society": "Society",
+  "health": "Health",
+  "work": "Work & Economy",
+  "b2c1-adj": "B2–C1 · Прилагательные",
+  "b2c1-noun": "B2–C1 · Существительные",
+  "b2c1-verb": "B2–C1 · Глаголы",
+  "b2c1-adv": "B2–C1 · Наречия",
+  "b2c1-prep": "B2–C1 · Предлоги",
+  "v-map": "📘 Map & Directions",
+  "v-garden": "📘 Garden & Outdoors",
+  "v-food": "📘 Food & Catering",
+  "v-env": "📘 Environment",
+  "v-eco": "📘 Economy & Society",
+  "v-hist": "📘 History & Culture",
+  "v-sounds": "📘 Sounds",
+  "v-link": "📘 Linking & Opinion",
+  "l-feel": "Уроки · Чувства и настроение",
+  "l-health": "Уроки · Здоровье и тело",
+  "l-daily": "Уроки · Быт и повседневность",
+  "l-study": "Уроки · Учёба, работа, деньги",
+  "l-desc": "Уроки · Люди и места",
+  "l-phrase": "Уроки · Фразы и идиомы"
+ },
+ "words": [
+  {
+   "word": "analyse",
+   "ipa": "/ˈænəlaɪz/",
+   "ru": "анализировать",
+   "def": "(verb) to examine something in detail in order to understand it",
+   "ex": "Researchers analysed data from over 2,000 households.",
+   "tags": "awl1"
+  },
+  {
+   "word": "approach",
+   "ipa": "/əˈprəʊtʃ/",
+   "ru": "подход; приближаться",
+   "def": "(noun) a way of dealing with a problem or situation",
+   "ex": "We need a more flexible approach to teaching languages.",
+   "tags": "awl1"
+  },
+  {
+   "word": "area",
+   "ipa": "/ˈeəriə/",
+   "ru": "область, район, сфера",
+   "def": "(noun) a particular part of a place, or a subject or field of activity",
+   "ex": "Rural areas often lack access to fast internet.",
+   "tags": "awl1"
+  },
+  {
+   "word": "assess",
+   "ipa": "/əˈses/",
+   "ru": "оценивать",
+   "def": "(verb) to judge the quality, value or importance of something",
+   "ex": "It is difficult to assess the long-term impact of the policy.",
+   "tags": "awl1"
+  },
+  {
+   "word": "assume",
+   "ipa": "/əˈsjuːm/",
+   "ru": "предполагать, допускать",
+   "def": "(verb) to accept that something is true without proof",
+   "ex": "Many people assume that technology always improves our lives.",
+   "tags": "awl1"
+  },
+  {
+   "word": "authority",
+   "ipa": "/ɔːˈθɒrəti/",
+   "ru": "власть, орган власти; авторитет",
+   "def": "(noun) the power to give orders, or an official organisation with that power",
+   "ex": "Local authorities are responsible for waste collection.",
+   "tags": "awl1"
+  },
+  {
+   "word": "available",
+   "ipa": "/əˈveɪləbl/",
+   "ru": "доступный, имеющийся",
+   "def": "(adj) able to be used or obtained",
+   "ex": "Free healthcare should be available to everyone.",
+   "tags": "awl1"
+  },
+  {
+   "word": "benefit",
+   "ipa": "/ˈbenɪfɪt/",
+   "ru": "польза, выгода; приносить пользу",
+   "def": "(noun) an advantage or helpful effect",
+   "ex": "The benefits of regular exercise are well documented.",
+   "tags": "awl1"
+  },
+  {
+   "word": "concept",
+   "ipa": "/ˈkɒnsept/",
+   "ru": "понятие, концепция",
+   "def": "(noun) an idea or principle",
+   "ex": "The concept of remote work was unfamiliar to many firms.",
+   "tags": "awl1"
+  },
+  {
+   "word": "consist",
+   "ipa": "/kənˈsɪst/",
+   "ru": "состоять (из)",
+   "def": "(verb) consist of — to be made of particular parts",
+   "ex": "The course consists of ten modules.",
+   "tags": "awl1"
+  },
+  {
+   "word": "constitute",
+   "ipa": "/ˈkɒnstɪtjuːt/",
+   "ru": "составлять, являться",
+   "def": "(verb) to be or form something",
+   "ex": "Women constitute almost half of the workforce.",
+   "tags": "awl1"
+  },
+  {
+   "word": "context",
+   "ipa": "/ˈkɒntekst/",
+   "ru": "контекст, обстоятельства",
+   "def": "(noun) the situation in which something happens",
+   "ex": "These figures must be seen in a historical context.",
+   "tags": "awl1"
+  },
+  {
+   "word": "contract",
+   "ipa": "/ˈkɒntrækt/",
+   "ru": "контракт, договор",
+   "def": "(noun) a legal written agreement",
+   "ex": "Many young people work on short-term contracts.",
+   "tags": "awl1"
+  },
+  {
+   "word": "create",
+   "ipa": "/kriˈeɪt/",
+   "ru": "создавать",
+   "def": "(verb) to make something new exist",
+   "ex": "The scheme aims to create 5,000 new jobs.",
+   "tags": "awl1"
+  },
+  {
+   "word": "data",
+   "ipa": "/ˈdeɪtə/",
+   "ru": "данные",
+   "def": "(noun) facts or information used for analysis",
+   "ex": "The data suggest a steady rise in obesity.",
+   "tags": "awl1"
+  },
+  {
+   "word": "define",
+   "ipa": "/dɪˈfaɪn/",
+   "ru": "определять, давать определение",
+   "def": "(verb) to explain the exact meaning or limits of something",
+   "ex": "Success is difficult to define.",
+   "tags": "awl1"
+  },
+  {
+   "word": "derive",
+   "ipa": "/dɪˈraɪv/",
+   "ru": "получать, происходить (от)",
+   "def": "(verb) to get something from a particular source",
+   "ex": "Many medicines are derived from plants.",
+   "tags": "awl1"
+  },
+  {
+   "word": "distribute",
+   "ipa": "/dɪˈstrɪbjuːt/",
+   "ru": "распределять, распространять",
+   "def": "(verb) to share or spread something among people or places",
+   "ex": "Wealth is not evenly distributed across the country.",
+   "tags": "awl1"
+  },
+  {
+   "word": "economy",
+   "ipa": "/ɪˈkɒnəmi/",
+   "ru": "экономика",
+   "def": "(noun) the system of trade, industry and money in a country",
+   "ex": "Tourism plays a vital role in the local economy.",
+   "tags": "awl1"
+  },
+  {
+   "word": "environment",
+   "ipa": "/ɪnˈvaɪrənmənt/",
+   "ru": "окружающая среда; обстановка",
+   "def": "(noun) the natural world, or the conditions in which people live or work",
+   "ex": "Plastic waste is harming the marine environment.",
+   "tags": "awl1"
+  },
+  {
+   "word": "establish",
+   "ipa": "/ɪˈstæblɪʃ/",
+   "ru": "учреждать, устанавливать",
+   "def": "(verb) to start an organisation or system; to discover facts",
+   "ex": "The university was established in 1890.",
+   "tags": "awl1"
+  },
+  {
+   "word": "estimate",
+   "ipa": "/ˈestɪmeɪt/",
+   "ru": "оценивать (примерно); оценка",
+   "def": "(verb) to guess the size, cost or value of something",
+   "ex": "It is estimated that 30% of food is wasted.",
+   "tags": "awl1"
+  },
+  {
+   "word": "evident",
+   "ipa": "/ˈevɪdənt/",
+   "ru": "очевидный",
+   "def": "(adj) clear and easy to see or understand",
+   "ex": "It is evident that more funding is needed.",
+   "tags": "awl1"
+  },
+  {
+   "word": "export",
+   "ipa": "/ˈekspɔːt/",
+   "ru": "экспорт; экспортировать",
+   "def": "(noun) goods sold to another country",
+   "ex": "Coffee is the country's main export.",
+   "tags": "awl1"
+  },
+  {
+   "word": "factor",
+   "ipa": "/ˈfæktə/",
+   "ru": "фактор",
+   "def": "(noun) one of the things that influence a result",
+   "ex": "Cost is a key factor in choosing a university.",
+   "tags": "awl1"
+  },
+  {
+   "word": "finance",
+   "ipa": "/ˈfaɪnæns/",
+   "ru": "финансы; финансировать",
+   "def": "(noun) the management of money; (verb) to provide money for",
+   "ex": "The project is financed by the government.",
+   "tags": "awl1"
+  },
+  {
+   "word": "formula",
+   "ipa": "/ˈfɔːmjələ/",
+   "ru": "формула; рецепт (успеха)",
+   "def": "(noun) a fixed method or set of rules for achieving something",
+   "ex": "There is no simple formula for happiness.",
+   "tags": "awl1"
+  },
+  {
+   "word": "function",
+   "ipa": "/ˈfʌŋkʃn/",
+   "ru": "функция; функционировать",
+   "def": "(noun) the purpose of something; (verb) to work correctly",
+   "ex": "Museums function as centres of learning.",
+   "tags": "awl1"
+  },
+  {
+   "word": "identify",
+   "ipa": "/aɪˈdentɪfaɪ/",
+   "ru": "определять, выявлять",
+   "def": "(verb) to recognise or discover who or what something is",
+   "ex": "The study identified three main causes of stress.",
+   "tags": "awl1 b2c1-verb"
+  },
+  {
+   "word": "income",
+   "ipa": "/ˈɪnkʌm/",
+   "ru": "доход",
+   "def": "(noun) money received from work or investments",
+   "ex": "Low-income families spend more on food proportionally.",
+   "tags": "awl1"
+  },
+  {
+   "word": "indicate",
+   "ipa": "/ˈɪndɪkeɪt/",
+   "ru": "указывать, свидетельствовать",
+   "def": "(verb) to show that something exists or is likely",
+   "ex": "The graph indicates a sharp decline after 2010.",
+   "tags": "awl1"
+  },
+  {
+   "word": "individual",
+   "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+   "ru": "личность; индивидуальный",
+   "def": "(noun) a single person; (adj) relating to one person",
+   "ex": "Every individual has the right to education.",
+   "tags": "awl1"
+  },
+  {
+   "word": "interpret",
+   "ipa": "/ɪnˈtɜːprɪt/",
+   "ru": "толковать, интерпретировать",
+   "def": "(verb) to explain or decide the meaning of something",
+   "ex": "The results can be interpreted in different ways.",
+   "tags": "awl1"
+  },
+  {
+   "word": "involve",
+   "ipa": "/ɪnˈvɒlv/",
+   "ru": "включать, вовлекать",
+   "def": "(verb) to include something as a necessary part; to make someone take part",
+   "ex": "The job involves a lot of travelling.",
+   "tags": "awl1 b2c1-verb"
+  },
+  {
+   "word": "issue",
+   "ipa": "/ˈɪʃuː/",
+   "ru": "проблема, вопрос; выпускать",
+   "def": "(noun) an important topic or problem for discussion",
+   "ex": "Climate change is a global issue.",
+   "tags": "awl1"
+  },
+  {
+   "word": "labour",
+   "ipa": "/ˈleɪbə/",
+   "ru": "труд, рабочая сила",
+   "def": "(noun) work, especially physical; workers as a group",
+   "ex": "Cheap labour attracts foreign companies.",
+   "tags": "awl1"
+  },
+  {
+   "word": "legal",
+   "ipa": "/ˈliːɡl/",
+   "ru": "юридический, законный",
+   "def": "(adj) connected with or allowed by the law",
+   "ex": "The legal age for driving varies between countries.",
+   "tags": "awl1"
+  },
+  {
+   "word": "legislation",
+   "ipa": "/ˌledʒɪsˈleɪʃn/",
+   "ru": "законодательство",
+   "def": "(noun) a law or set of laws",
+   "ex": "New legislation bans smoking in public places.",
+   "tags": "awl1"
+  },
+  {
+   "word": "major",
+   "ipa": "/ˈmeɪdʒə/",
+   "ru": "крупный, главный",
+   "def": "(adj) very large or important",
+   "ex": "Traffic congestion is a major problem in big cities.",
+   "tags": "awl1 b2c1-adj"
+  },
+  {
+   "word": "method",
+   "ipa": "/ˈmeθəd/",
+   "ru": "метод, способ",
+   "def": "(noun) a particular way of doing something",
+   "ex": "Traditional teaching methods are still effective.",
+   "tags": "awl1"
+  },
+  {
+   "word": "occur",
+   "ipa": "/əˈkɜː/",
+   "ru": "происходить, случаться",
+   "def": "(verb) to happen",
+   "ex": "Most accidents occur at home.",
+   "tags": "awl1 b2c1-verb"
+  },
+  {
+   "word": "percent",
+   "ipa": "/pəˈsent/",
+   "ru": "процент",
+   "def": "(noun) one part in every hundred",
+   "ex": "Sales rose by 15 percent in 2020.",
+   "tags": "awl1"
+  },
+  {
+   "word": "period",
+   "ipa": "/ˈpɪəriəd/",
+   "ru": "период",
+   "def": "(noun) a length of time",
+   "ex": "Prices remained stable over the same period.",
+   "tags": "awl1"
+  },
+  {
+   "word": "policy",
+   "ipa": "/ˈpɒləsi/",
+   "ru": "политика, курс",
+   "def": "(noun) a plan of action agreed by a government or organisation",
+   "ex": "The government introduced a new housing policy.",
+   "tags": "awl1"
+  },
+  {
+   "word": "principle",
+   "ipa": "/ˈprɪnsəpl/",
+   "ru": "принцип",
+   "def": "(noun) a basic rule or belief",
+   "ex": "Equality is a fundamental principle of democracy.",
+   "tags": "awl1"
+  },
+  {
+   "word": "proceed",
+   "ipa": "/prəˈsiːd/",
+   "ru": "продолжать, приступать",
+   "def": "(verb) to continue, or to start doing something",
+   "ex": "The council decided to proceed with the plan.",
+   "tags": "awl1"
+  },
+  {
+   "word": "process",
+   "ipa": "/ˈprəʊses/",
+   "ru": "процесс; обрабатывать",
+   "def": "(noun) a series of actions to achieve a result",
+   "ex": "Learning a language is a slow process.",
+   "tags": "awl1"
+  },
+  {
+   "word": "require",
+   "ipa": "/rɪˈkwaɪə/",
+   "ru": "требовать",
+   "def": "(verb) to need something or make it necessary",
+   "ex": "Most jobs now require basic computer skills.",
+   "tags": "awl1 b2c1-verb"
+  },
+  {
+   "word": "research",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "ru": "исследование; исследовать",
+   "def": "(noun) detailed study to discover new facts",
+   "ex": "Recent research shows that sleep affects memory.",
+   "tags": "awl1"
+  },
+  {
+   "word": "respond",
+   "ipa": "/rɪˈspɒnd/",
+   "ru": "отвечать, реагировать",
+   "def": "(verb) to reply or react to something",
+   "ex": "The government responded quickly to the crisis.",
+   "tags": "awl1"
+  },
+  {
+   "word": "role",
+   "ipa": "/rəʊl/",
+   "ru": "роль",
+   "def": "(noun) the function or position of someone or something",
+   "ex": "Parents play a crucial role in a child's development.",
+   "tags": "awl1"
+  },
+  {
+   "word": "section",
+   "ipa": "/ˈsekʃn/",
+   "ru": "раздел, часть",
+   "def": "(noun) one of the parts something is divided into",
+   "ex": "The reading section takes 60 minutes.",
+   "tags": "awl1"
+  },
+  {
+   "word": "sector",
+   "ipa": "/ˈsektə/",
+   "ru": "сектор, отрасль",
+   "def": "(noun) a part of a country's economy or business",
+   "ex": "The service sector employs most of the population.",
+   "tags": "awl1"
+  },
+  {
+   "word": "significant",
+   "ipa": "/sɪɡˈnɪfɪkənt/",
+   "ru": "значительный, существенный",
+   "def": "(adj) large or important enough to have an effect",
+   "ex": "There was a significant increase in unemployment.",
+   "tags": "awl1 b2c1-adj"
+  },
+  {
+   "word": "similar",
+   "ipa": "/ˈsɪmələ/",
+   "ru": "похожий, аналогичный",
+   "def": "(adj) almost the same as something else",
+   "ex": "The two countries face similar challenges.",
+   "tags": "awl1"
+  },
+  {
+   "word": "source",
+   "ipa": "/sɔːs/",
+   "ru": "источник",
+   "def": "(noun) where something comes from",
+   "ex": "Solar power is a clean source of energy.",
+   "tags": "awl1"
+  },
+  {
+   "word": "specific",
+   "ipa": "/spəˈsɪfɪk/",
+   "ru": "конкретный, определённый",
+   "def": "(adj) clearly defined or particular",
+   "ex": "Give a specific example to support your view.",
+   "tags": "awl1"
+  },
+  {
+   "word": "structure",
+   "ipa": "/ˈstrʌktʃə/",
+   "ru": "структура, строение",
+   "def": "(noun) the way parts are arranged or organised",
+   "ex": "The essay has a clear structure.",
+   "tags": "awl1"
+  },
+  {
+   "word": "theory",
+   "ipa": "/ˈθɪəri/",
+   "ru": "теория",
+   "def": "(noun) a set of ideas intended to explain something",
+   "ex": "In theory, the plan should reduce costs.",
+   "tags": "awl1"
+  },
+  {
+   "word": "vary",
+   "ipa": "/ˈveəri/",
+   "ru": "различаться, меняться",
+   "def": "(verb) to be different in different situations",
+   "ex": "Prices vary from region to region.",
+   "tags": "awl1"
+  },
+  {
+   "word": "alleviate",
+   "ipa": "/əˈliːvieɪt/",
+   "ru": "облегчать, смягчать",
+   "def": "(verb) to make a problem or suffering less severe",
+   "ex": "Building more homes could alleviate the housing shortage.",
+   "tags": "academic"
+  },
+  {
+   "word": "exacerbate",
+   "ipa": "/ɪɡˈzæsəbeɪt/",
+   "ru": "усугублять",
+   "def": "(verb) to make a bad situation worse",
+   "ex": "Cutting funding would only exacerbate the problem.",
+   "tags": "academic"
+  },
+  {
+   "word": "substantial",
+   "ipa": "/səbˈstænʃl/",
+   "ru": "существенный, значительный",
+   "def": "(adj) large in amount or importance",
+   "ex": "The scheme requires substantial investment.",
+   "tags": "academic"
+  },
+  {
+   "word": "inevitable",
+   "ipa": "/ɪnˈevɪtəbl/",
+   "ru": "неизбежный",
+   "def": "(adj) certain to happen and impossible to avoid",
+   "ex": "Some job losses are inevitable as automation spreads.",
+   "tags": "academic"
+  },
+  {
+   "word": "controversial",
+   "ipa": "/ˌkɒntrəˈvɜːʃl/",
+   "ru": "спорный, противоречивый",
+   "def": "(adj) causing a lot of disagreement",
+   "ex": "Animal testing remains a controversial issue.",
+   "tags": "academic b2c1-adj"
+  },
+  {
+   "word": "comprehensive",
+   "ipa": "/ˌkɒmprɪˈhensɪv/",
+   "ru": "всесторонний, исчерпывающий",
+   "def": "(adj) including everything or nearly everything",
+   "ex": "The report offers a comprehensive review of the evidence.",
+   "tags": "academic v-eco"
+  },
+  {
+   "word": "prevalent",
+   "ipa": "/ˈprevələnt/",
+   "ru": "распространённый",
+   "def": "(adj) existing commonly at a particular time or place",
+   "ex": "Obesity is more prevalent in urban areas.",
+   "tags": "academic"
+  },
+  {
+   "word": "profound",
+   "ipa": "/prəˈfaʊnd/",
+   "ru": "глубокий (о влиянии)",
+   "def": "(adj) very great or intense",
+   "ex": "The internet has had a profound effect on society.",
+   "tags": "academic"
+  },
+  {
+   "word": "plausible",
+   "ipa": "/ˈplɔːzəbl/",
+   "ru": "правдоподобный",
+   "def": "(adj) seeming reasonable or likely to be true",
+   "ex": "This is a plausible explanation for the decline.",
+   "tags": "academic"
+  },
+  {
+   "word": "ambiguous",
+   "ipa": "/æmˈbɪɡjuəs/",
+   "ru": "двусмысленный, неоднозначный",
+   "def": "(adj) having more than one possible meaning",
+   "ex": "The wording of the law is ambiguous.",
+   "tags": "academic"
+  },
+  {
+   "word": "advocate",
+   "ipa": "/ˈædvəkeɪt/",
+   "ru": "выступать за; сторонник",
+   "def": "(verb) to publicly support an idea or plan",
+   "ex": "Many experts advocate a four-day working week.",
+   "tags": "academic"
+  },
+  {
+   "word": "undermine",
+   "ipa": "/ˌʌndəˈmaɪn/",
+   "ru": "подрывать",
+   "def": "(verb) to gradually make something weaker or less effective",
+   "ex": "Fake news undermines trust in the media.",
+   "tags": "academic"
+  },
+  {
+   "word": "foster",
+   "ipa": "/ˈfɒstə/",
+   "ru": "способствовать развитию, поощрять",
+   "def": "(verb) to encourage the development of something",
+   "ex": "Team sports foster cooperation among children.",
+   "tags": "academic"
+  },
+  {
+   "word": "enhance",
+   "ipa": "/ɪnˈhɑːns/",
+   "ru": "улучшать, усиливать",
+   "def": "(verb) to improve the quality or value of something",
+   "ex": "Travel can enhance our understanding of other cultures.",
+   "tags": "academic b2c1-verb"
+  },
+  {
+   "word": "hinder",
+   "ipa": "/ˈhɪndə/",
+   "ru": "мешать, препятствовать",
+   "def": "(verb) to make it difficult for something to develop",
+   "ex": "Poor infrastructure hinders economic growth.",
+   "tags": "academic"
+  },
+  {
+   "word": "deteriorate",
+   "ipa": "/dɪˈtɪəriəreɪt/",
+   "ru": "ухудшаться",
+   "def": "(verb) to become worse",
+   "ex": "Air quality has deteriorated in recent years.",
+   "tags": "academic"
+  },
+  {
+   "word": "fluctuate",
+   "ipa": "/ˈflʌktʃueɪt/",
+   "ru": "колебаться (о значениях)",
+   "def": "(verb) to change frequently in level or amount",
+   "ex": "Oil prices fluctuated between 2015 and 2020.",
+   "tags": "academic"
+  },
+  {
+   "word": "phenomenon",
+   "ipa": "/fəˈnɒmɪnən/",
+   "ru": "явление, феномен",
+   "def": "(noun) something that exists or happens, especially something unusual",
+   "ex": "Globalisation is a relatively recent phenomenon.",
+   "tags": "academic"
+  },
+  {
+   "word": "consequence",
+   "ipa": "/ˈkɒnsɪkwəns/",
+   "ru": "последствие",
+   "def": "(noun) a result of an action or situation, often a bad one",
+   "ex": "Deforestation has serious consequences for wildlife.",
+   "tags": "academic b2c1-noun v-env"
+  },
+  {
+   "word": "notion",
+   "ipa": "/ˈnəʊʃn/",
+   "ru": "понятие, представление",
+   "def": "(noun) an idea or belief",
+   "ex": "The notion that money brings happiness is questionable.",
+   "tags": "academic"
+  },
+  {
+   "word": "perspective",
+   "ipa": "/pəˈspektɪv/",
+   "ru": "точка зрения, взгляд",
+   "def": "(noun) a particular way of thinking about something",
+   "ex": "Living abroad gives you a new perspective on life.",
+   "tags": "academic"
+  },
+  {
+   "word": "criterion",
+   "ipa": "/kraɪˈtɪəriən/",
+   "ru": "критерий (мн. criteria)",
+   "def": "(noun) a standard used for judging something",
+   "ex": "Price is not the only criterion for choosing a product.",
+   "tags": "academic"
+  },
+  {
+   "word": "implication",
+   "ipa": "/ˌɪmplɪˈkeɪʃn/",
+   "ru": "последствие, подтекст",
+   "def": "(noun) a possible future effect of an action or decision",
+   "ex": "The new law has serious implications for small businesses.",
+   "tags": "academic b2c1-noun"
+  },
+  {
+   "word": "adverse",
+   "ipa": "/ˈædvɜːs/",
+   "ru": "неблагоприятный, вредный",
+   "def": "(adj) negative or harmful",
+   "ex": "Screen time may have adverse effects on sleep.",
+   "tags": "academic"
+  },
+  {
+   "word": "crucial",
+   "ipa": "/ˈkruːʃl/",
+   "ru": "ключевой, решающий",
+   "def": "(adj) extremely important",
+   "ex": "Early diagnosis is crucial for successful treatment.",
+   "tags": "academic"
+  },
+  {
+   "word": "feasible",
+   "ipa": "/ˈfiːzəbl/",
+   "ru": "осуществимый",
+   "def": "(adj) possible and practical to do",
+   "ex": "Is it feasible to ban cars from city centres?",
+   "tags": "academic"
+  },
+  {
+   "word": "conventional",
+   "ipa": "/kənˈvenʃənl/",
+   "ru": "традиционный, обычный",
+   "def": "(adj) following accepted ways of doing things",
+   "ex": "Online courses are replacing conventional classrooms.",
+   "tags": "academic"
+  },
+  {
+   "word": "contemporary",
+   "ipa": "/kənˈtemprəri/",
+   "ru": "современный",
+   "def": "(adj) belonging to the present time",
+   "ex": "Loneliness is a common problem in contemporary society.",
+   "tags": "academic"
+  },
+  {
+   "word": "diverse",
+   "ipa": "/daɪˈvɜːs/",
+   "ru": "разнообразный",
+   "def": "(adj) including many different types of people or things",
+   "ex": "London has a very diverse population.",
+   "tags": "academic"
+  },
+  {
+   "word": "widespread",
+   "ipa": "/ˈwaɪdspred/",
+   "ru": "широко распространённый",
+   "def": "(adj) existing or happening in many places or among many people",
+   "ex": "There is widespread concern about rising prices.",
+   "tags": "academic"
+  },
+  {
+   "word": "detrimental",
+   "ipa": "/ˌdetrɪˈmentl/",
+   "ru": "пагубный, вредный",
+   "def": "(adj) causing harm or damage",
+   "ex": "Stress can be detrimental to your health.",
+   "tags": "academic"
+  },
+  {
+   "word": "tackle",
+   "ipa": "/ˈtækl/",
+   "ru": "решать (проблему), браться за",
+   "def": "(verb) to make a determined effort to deal with a problem",
+   "ex": "Governments must work together to tackle climate change.",
+   "tags": "academic"
+  },
+  {
+   "word": "deforestation",
+   "ipa": "/diːˌfɒrɪˈsteɪʃn/",
+   "ru": "вырубка лесов",
+   "def": "(noun) the cutting down of trees over a large area",
+   "ex": "Deforestation threatens countless species.",
+   "tags": "env"
+  },
+  {
+   "word": "biodiversity",
+   "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "ru": "биоразнообразие",
+   "def": "(noun) the variety of plants and animals in a particular place",
+   "ex": "Pesticides are reducing biodiversity on farmland.",
+   "tags": "env"
+  },
+  {
+   "word": "emission",
+   "ipa": "/iˈmɪʃn/",
+   "ru": "выброс (газов)",
+   "def": "(noun) gas or other substance sent into the air",
+   "ex": "Carbon emissions must be cut by half.",
+   "tags": "env"
+  },
+  {
+   "word": "sustainable",
+   "ipa": "/səˈsteɪnəbl/",
+   "ru": "устойчивый, экологичный",
+   "def": "(adj) able to continue without damaging the environment",
+   "ex": "We need more sustainable forms of transport.",
+   "tags": "env"
+  },
+  {
+   "word": "renewable",
+   "ipa": "/rɪˈnjuːəbl/",
+   "ru": "возобновляемый",
+   "def": "(adj) (of energy) produced from sources that do not run out",
+   "ex": "Wind and solar are renewable sources of energy.",
+   "tags": "env"
+  },
+  {
+   "word": "mitigate",
+   "ipa": "/ˈmɪtɪɡeɪt/",
+   "ru": "смягчать, уменьшать (вред)",
+   "def": "(verb) to make something harmful less serious",
+   "ex": "Planting trees can help mitigate the effects of flooding.",
+   "tags": "env"
+  },
+  {
+   "word": "depletion",
+   "ipa": "/dɪˈpliːʃn/",
+   "ru": "истощение",
+   "def": "(noun) the reduction of something until little remains",
+   "ex": "Overfishing has led to the depletion of fish stocks.",
+   "tags": "env"
+  },
+  {
+   "word": "contamination",
+   "ipa": "/kənˌtæmɪˈneɪʃn/",
+   "ru": "загрязнение, заражение",
+   "def": "(noun) the act of making something dirty or poisonous",
+   "ex": "Industrial waste causes water contamination.",
+   "tags": "env"
+  },
+  {
+   "word": "habitat",
+   "ipa": "/ˈhæbɪtæt/",
+   "ru": "среда обитания",
+   "def": "(noun) the natural home of an animal or plant",
+   "ex": "Urban growth is destroying natural habitats.",
+   "tags": "env"
+  },
+  {
+   "word": "endangered",
+   "ipa": "/ɪnˈdeɪndʒəd/",
+   "ru": "находящийся под угрозой исчезновения",
+   "def": "(adj) at risk of no longer existing",
+   "ex": "The tiger is an endangered species.",
+   "tags": "env"
+  },
+  {
+   "word": "curriculum",
+   "ipa": "/kəˈrɪkjələm/",
+   "ru": "учебная программа",
+   "def": "(noun) the subjects taught in a school or course",
+   "ex": "Coding should be part of the school curriculum.",
+   "tags": "edu"
+  },
+  {
+   "word": "literacy",
+   "ipa": "/ˈlɪtərəsi/",
+   "ru": "грамотность",
+   "def": "(noun) the ability to read and write",
+   "ex": "Adult literacy rates have improved dramatically.",
+   "tags": "edu"
+  },
+  {
+   "word": "tuition",
+   "ipa": "/tjuˈɪʃn/",
+   "ru": "обучение; плата за обучение",
+   "def": "(noun) teaching, or the money paid for it",
+   "ex": "Tuition fees have tripled in a decade.",
+   "tags": "edu"
+  },
+  {
+   "word": "compulsory",
+   "ipa": "/kəmˈpʌlsəri/",
+   "ru": "обязательный",
+   "def": "(adj) required by law or a rule",
+   "ex": "Should volunteering be compulsory for teenagers?",
+   "tags": "edu"
+  },
+  {
+   "word": "vocational",
+   "ipa": "/vəʊˈkeɪʃənl/",
+   "ru": "профессиональный (об обучении)",
+   "def": "(adj) teaching the skills needed for a particular job",
+   "ex": "Vocational training can reduce youth unemployment.",
+   "tags": "edu"
+  },
+  {
+   "word": "discipline",
+   "ipa": "/ˈdɪsəplɪn/",
+   "ru": "дисциплина; научная область",
+   "def": "(noun) training to obey rules; a subject of study",
+   "ex": "Lack of discipline in classrooms worries teachers.",
+   "tags": "edu"
+  },
+  {
+   "word": "acquire",
+   "ipa": "/əˈkwaɪə/",
+   "ru": "приобретать, овладевать",
+   "def": "(verb) to gain knowledge or skills",
+   "ex": "Children acquire languages more easily than adults.",
+   "tags": "edu b2c1-verb"
+  },
+  {
+   "word": "academic",
+   "ipa": "/ˌækəˈdemɪk/",
+   "ru": "академический, учебный",
+   "def": "(adj) relating to education and scholarship",
+   "ex": "Academic success is not the only measure of intelligence.",
+   "tags": "edu"
+  },
+  {
+   "word": "innovation",
+   "ipa": "/ˌɪnəˈveɪʃn/",
+   "ru": "инновация, новшество",
+   "def": "(noun) a new idea, method or product",
+   "ex": "Technological innovation drives economic growth.",
+   "tags": "tech"
+  },
+  {
+   "word": "obsolete",
+   "ipa": "/ˈɒbsəliːt/",
+   "ru": "устаревший",
+   "def": "(adj) no longer used because something newer exists",
+   "ex": "Many jobs will become obsolete because of AI.",
+   "tags": "tech"
+  },
+  {
+   "word": "automation",
+   "ipa": "/ˌɔːtəˈmeɪʃn/",
+   "ru": "автоматизация",
+   "def": "(noun) the use of machines to do work previously done by people",
+   "ex": "Automation has transformed car manufacturing.",
+   "tags": "tech"
+  },
+  {
+   "word": "breakthrough",
+   "ipa": "/ˈbreɪkθruː/",
+   "ru": "прорыв",
+   "def": "(noun) an important new discovery or development",
+   "ex": "Scientists made a breakthrough in cancer research.",
+   "tags": "tech"
+  },
+  {
+   "word": "surveillance",
+   "ipa": "/sɜːˈveɪləns/",
+   "ru": "наблюдение, слежка",
+   "def": "(noun) the careful watching of people, often by authorities",
+   "ex": "CCTV surveillance raises privacy concerns.",
+   "tags": "tech"
+  },
+  {
+   "word": "cutting-edge",
+   "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+   "ru": "передовой, новейший",
+   "def": "(adj) the most modern and advanced",
+   "ex": "The lab uses cutting-edge equipment.",
+   "tags": "tech"
+  },
+  {
+   "word": "reliance",
+   "ipa": "/rɪˈlaɪəns/",
+   "ru": "зависимость, опора",
+   "def": "(noun) the state of depending on something",
+   "ex": "Our reliance on smartphones is growing.",
+   "tags": "tech"
+  },
+  {
+   "word": "urbanisation",
+   "ipa": "/ˌɜːbənaɪˈzeɪʃn/",
+   "ru": "урбанизация",
+   "def": "(noun) the process of more people moving to cities",
+   "ex": "Rapid urbanisation puts pressure on housing.",
+   "tags": "society"
+  },
+  {
+   "word": "inequality",
+   "ipa": "/ˌɪnɪˈkwɒləti/",
+   "ru": "неравенство",
+   "def": "(noun) an unfair difference between groups in society",
+   "ex": "Income inequality has widened in many countries.",
+   "tags": "society"
+  },
+  {
+   "word": "demographic",
+   "ipa": "/ˌdeməˈɡræfɪk/",
+   "ru": "демографический",
+   "def": "(adj) relating to the structure of populations",
+   "ex": "An ageing population is a major demographic challenge.",
+   "tags": "society"
+  },
+  {
+   "word": "welfare",
+   "ipa": "/ˈwelfeə/",
+   "ru": "благосостояние; соцобеспечение",
+   "def": "(noun) health and happiness; help given by the state to people in need",
+   "ex": "Taxes fund the welfare system.",
+   "tags": "society"
+  },
+  {
+   "word": "affluent",
+   "ipa": "/ˈæfluənt/",
+   "ru": "состоятельный, богатый",
+   "def": "(adj) having a lot of money",
+   "ex": "Affluent families can afford private schools.",
+   "tags": "society"
+  },
+  {
+   "word": "deprivation",
+   "ipa": "/ˌdeprɪˈveɪʃn/",
+   "ru": "лишения, нужда",
+   "def": "(noun) a lack of things necessary for a good life",
+   "ex": "Crime is often linked to social deprivation.",
+   "tags": "society"
+  },
+  {
+   "word": "cohesion",
+   "ipa": "/kəʊˈhiːʒn/",
+   "ru": "сплочённость",
+   "def": "(noun) the state of people being united",
+   "ex": "Community events strengthen social cohesion.",
+   "tags": "society"
+  },
+  {
+   "word": "heritage",
+   "ipa": "/ˈherɪtɪdʒ/",
+   "ru": "наследие",
+   "def": "(noun) traditions, buildings and culture passed down from the past",
+   "ex": "Governments should protect cultural heritage.",
+   "tags": "society"
+  },
+  {
+   "word": "sedentary",
+   "ipa": "/ˈsedntri/",
+   "ru": "малоподвижный, сидячий",
+   "def": "(adj) involving a lot of sitting and little exercise",
+   "ex": "A sedentary lifestyle increases the risk of heart disease.",
+   "tags": "health"
+  },
+  {
+   "word": "obesity",
+   "ipa": "/əʊˈbiːsəti/",
+   "ru": "ожирение",
+   "def": "(noun) the condition of being extremely overweight",
+   "ex": "Childhood obesity is rising worldwide.",
+   "tags": "health"
+  },
+  {
+   "word": "epidemic",
+   "ipa": "/ˌepɪˈdemɪk/",
+   "ru": "эпидемия",
+   "def": "(noun) a large number of cases of a disease at the same time",
+   "ex": "Experts describe loneliness as a modern epidemic.",
+   "tags": "health"
+  },
+  {
+   "word": "sanitation",
+   "ipa": "/ˌsænɪˈteɪʃn/",
+   "ru": "санитария",
+   "def": "(noun) systems for clean water and removing waste",
+   "ex": "Poor sanitation spreads disease.",
+   "tags": "health"
+  },
+  {
+   "word": "well-being",
+   "ipa": "/ˌwel ˈbiːɪŋ/",
+   "ru": "благополучие",
+   "def": "(noun) the state of being healthy and happy",
+   "ex": "Green spaces improve mental well-being.",
+   "tags": "health"
+  },
+  {
+   "word": "life expectancy",
+   "ipa": "/ˈlaɪf ɪkspektənsi/",
+   "ru": "ожидаемая продолжительность жизни",
+   "def": "(noun) the average number of years a person is expected to live",
+   "ex": "Life expectancy has risen steadily since 1950.",
+   "tags": "health"
+  },
+  {
+   "word": "unemployment",
+   "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+   "ru": "безработица",
+   "def": "(noun) the state of not having a job; the number of people without jobs",
+   "ex": "Youth unemployment reached 20% last year.",
+   "tags": "work"
+  },
+  {
+   "word": "incentive",
+   "ipa": "/ɪnˈsentɪv/",
+   "ru": "стимул",
+   "def": "(noun) something that encourages a person to do something",
+   "ex": "Tax incentives encourage people to buy electric cars.",
+   "tags": "work"
+  },
+  {
+   "word": "productivity",
+   "ipa": "/ˌprɒdʌkˈtɪvəti/",
+   "ru": "производительность",
+   "def": "(noun) the rate at which work is done",
+   "ex": "Flexible hours may boost productivity.",
+   "tags": "work"
+  },
+  {
+   "word": "workforce",
+   "ipa": "/ˈwɜːkfɔːs/",
+   "ru": "рабочая сила, персонал",
+   "def": "(noun) all the people who work in a company or country",
+   "ex": "Women make up 47% of the workforce.",
+   "tags": "work"
+  },
+  {
+   "word": "outsource",
+   "ipa": "/ˈaʊtsɔːs/",
+   "ru": "передавать на аутсорсинг",
+   "def": "(verb) to pay another company to do work",
+   "ex": "Many firms outsource customer service abroad.",
+   "tags": "work"
+  },
+  {
+   "word": "revenue",
+   "ipa": "/ˈrevənjuː/",
+   "ru": "доход, выручка",
+   "def": "(noun) money that a business or government receives",
+   "ex": "Tourism generates significant revenue.",
+   "tags": "work"
+  },
+  {
+   "word": "recession",
+   "ipa": "/rɪˈseʃn/",
+   "ru": "спад, рецессия",
+   "def": "(noun) a period when the economy is not successful",
+   "ex": "Many businesses closed during the recession.",
+   "tags": "work v-eco"
+  },
+  {
+   "word": "entrepreneur",
+   "ipa": "/ˌɒntrəprəˈnɜː/",
+   "ru": "предприниматель",
+   "def": "(noun) a person who starts their own business",
+   "ex": "Young entrepreneurs benefit from government grants.",
+   "tags": "work"
+  },
+  {
+   "word": "additional",
+   "ipa": "/əˈdɪʃənl/",
+   "ru": "дополнительный",
+   "def": "(adj) added to what already exists or is expected",
+   "ex": "The scheme will require additional funding from the government.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "complex",
+   "ipa": "/ˈkɒmpleks/",
+   "ru": "сложный, комплексный",
+   "def": "(adj) made of many connected parts and difficult to understand",
+   "ex": "Climate change is a complex problem with no single solution.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "deep-seated",
+   "ipa": "/ˌdiːp ˈsiːtɪd/",
+   "ru": "глубоко укоренившийся",
+   "def": "(adj) (of a feeling, belief or problem) strongly held or existing for a long time and hard to change",
+   "ex": "There is a deep-seated distrust of politicians in many countries.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "flawed",
+   "ipa": "/flɔːd/",
+   "ru": "ошибочный, имеющий недостатки",
+   "def": "(adj) having a mistake or weakness that makes it less effective or valid",
+   "ex": "The study was flawed because the sample was too small.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "frequent",
+   "ipa": "/ˈfriːkwənt/",
+   "ru": "частый",
+   "def": "(adj) happening often",
+   "ex": "Frequent use of social media can affect concentration.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "indisputable",
+   "ipa": "/ˌɪndɪˈspjuːtəbl/",
+   "ru": "бесспорный, неоспоримый",
+   "def": "(adj) so obviously true that nobody can argue against it",
+   "ex": "It is indisputable that smoking damages health.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "justified",
+   "ipa": "/ˈdʒʌstɪfaɪd/",
+   "ru": "оправданный, обоснованный",
+   "def": "(adj) having a good reason; fair in the circumstances",
+   "ex": "Higher taxes on sugary drinks are justified by the health benefits.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "legitimate",
+   "ipa": "/lɪˈdʒɪtɪmət/",
+   "ru": "обоснованный, законный",
+   "def": "(adj) reasonable and acceptable; allowed by law",
+   "ex": "Parents have legitimate concerns about online safety.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "likely",
+   "ipa": "/ˈlaɪkli/",
+   "ru": "вероятный; скорее всего",
+   "def": "(adj) expected to happen or be true; (adv) probably",
+   "ex": "Prices are likely to rise further next year.",
+   "tags": "b2c1-adj b2c1-adv"
+  },
+  {
+   "word": "long-term",
+   "ipa": "/ˌlɒŋ ˈtɜːm/",
+   "ru": "долгосрочный",
+   "def": "(adj) continuing for or relating to a long period of time",
+   "ex": "The long-term effects of the drug are still unknown.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "novel",
+   "ipa": "/ˈnɒvl/",
+   "ru": "новый, оригинальный (о методе, идее)",
+   "def": "(adj) new and different from anything known before",
+   "ex": "Researchers have developed a novel approach to recycling plastic.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "ordinary",
+   "ipa": "/ˈɔːdnri/",
+   "ru": "обычный, повседневный",
+   "def": "(adj) normal, not special or unusual",
+   "ex": "Ordinary citizens are often ignored in policy decisions.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "particular",
+   "ipa": "/pəˈtɪkjələ/",
+   "ru": "конкретный, определённый",
+   "def": "(adj) used to refer to one specific person or thing rather than others",
+   "ex": "This particular method has been tested in several schools.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "persistent",
+   "ipa": "/pəˈsɪstənt/",
+   "ru": "постоянный, длительный, устойчивый",
+   "def": "(adj) continuing for a long time or happening again and again",
+   "ex": "Persistent unemployment can lead to social unrest.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "potential",
+   "ipa": "/pəˈtenʃl/",
+   "ru": "потенциальный; потенциал",
+   "def": "(adj) possible but not yet achieved; (noun) qualities that can develop in the future",
+   "ex": "Renewable energy has enormous potential in sunny countries.",
+   "tags": "b2c1-adj b2c1-noun"
+  },
+  {
+   "word": "prominent",
+   "ipa": "/ˈprɒmɪnənt/",
+   "ru": "заметный, выдающийся",
+   "def": "(adj) important and well known; easily noticed",
+   "ex": "Several prominent scientists signed the letter.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "qualified",
+   "ipa": "/ˈkwɒlɪfaɪd/",
+   "ru": "квалифицированный",
+   "def": "(adj) having passed the exams or training needed for a job",
+   "ex": "There is a shortage of qualified nurses in rural areas.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "repetitive",
+   "ipa": "/rɪˈpetətɪv/",
+   "ru": "повторяющийся, однообразный",
+   "def": "(adj) doing or saying the same thing many times, often in a boring way",
+   "ex": "Robots are ideal for repetitive tasks in factories.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "undeniable",
+   "ipa": "/ˌʌndɪˈnaɪəbl/",
+   "ru": "неоспоримый, несомненный",
+   "def": "(adj) clearly true, so that it cannot be denied",
+   "ex": "The benefits of education are undeniable.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "unexplained",
+   "ipa": "/ˌʌnɪkˈspleɪnd/",
+   "ru": "необъяснённый",
+   "def": "(adj) without a known reason or cause",
+   "ex": "Scientists are investigating the unexplained decline in bee populations.",
+   "tags": "b2c1-adj"
+  },
+  {
+   "word": "acknowledgement",
+   "ipa": "/əkˈnɒlɪdʒmənt/",
+   "ru": "признание, осознание",
+   "def": "(noun) the act of accepting that something is true or exists",
+   "ex": "There is growing acknowledgement that mental health matters as much as physical health.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "assumption",
+   "ipa": "/əˈsʌmpʃn/",
+   "ru": "предположение, допущение",
+   "def": "(noun) something you accept as true without proof",
+   "ex": "The argument is based on the assumption that people act rationally.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "circumstances",
+   "ipa": "/ˈsɜːkəmstənsɪz/",
+   "ru": "обстоятельства",
+   "def": "(noun, plural) the facts or conditions that affect a situation",
+   "ex": "Under no circumstances should children be left unsupervised near water.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "claim",
+   "ipa": "/kleɪm/",
+   "ru": "утверждать; утверждение",
+   "def": "(verb) to say that something is true without proving it; (noun) a statement that something is true",
+   "ex": "Some experts claim that homework has little educational value.",
+   "tags": "b2c1-noun b2c1-verb"
+  },
+  {
+   "word": "coincidence",
+   "ipa": "/kəʊˈɪnsɪdəns/",
+   "ru": "совпадение",
+   "def": "(noun) a situation in which two things happen together by chance",
+   "ex": "It is no coincidence that crime is higher in poorer areas.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "compelling evidence",
+   "ipa": "/kəmˈpelɪŋ ˈevɪdəns/",
+   "ru": "убедительные доказательства",
+   "def": "(noun phrase) evidence so strong that it makes you believe something",
+   "ex": "There is compelling evidence that exercise improves memory.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "concern",
+   "ipa": "/kənˈsɜːn/",
+   "ru": "беспокойство, опасение; касаться",
+   "def": "(noun) a feeling of worry about something important; (verb) to be about or involve something",
+   "ex": "There is growing concern about the cost of higher education.",
+   "tags": "b2c1-noun b2c1-verb"
+  },
+  {
+   "word": "correlation",
+   "ipa": "/ˌkɒrəˈleɪʃn/",
+   "ru": "взаимосвязь, корреляция",
+   "def": "(noun) a connection between two things in which one changes when the other does",
+   "ex": "There is a strong correlation between income and life expectancy.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "distress",
+   "ipa": "/dɪˈstres/",
+   "ru": "бедствие, сильное страдание",
+   "def": "(noun) great worry, sadness or pain; a situation of danger or difficulty",
+   "ex": "Exam pressure can cause considerable distress among students.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "diversity",
+   "ipa": "/daɪˈvɜːsəti/",
+   "ru": "разнообразие, многообразие",
+   "def": "(noun) the fact of including many different types of people or things",
+   "ex": "Cultural diversity can make cities more creative.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "evidence",
+   "ipa": "/ˈevɪdəns/",
+   "ru": "доказательства, свидетельства",
+   "def": "(noun, uncountable) facts or signs that show something is true",
+   "ex": "There is little evidence to support this claim.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "extent",
+   "ipa": "/ɪkˈstent/",
+   "ru": "степень, мера, масштаб",
+   "def": "(noun) the degree or size of something",
+   "ex": "To what extent should governments control the internet?",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "feature",
+   "ipa": "/ˈfiːtʃə/",
+   "ru": "особенность, характерная черта",
+   "def": "(noun) a typical quality or important part of something",
+   "ex": "Public transport is a key feature of modern cities.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "field",
+   "ipa": "/fiːld/",
+   "ru": "область, сфера деятельности",
+   "def": "(noun) an area of study or activity",
+   "ex": "She is a leading expert in the field of genetics.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "impact",
+   "ipa": "/ˈɪmpækt/",
+   "ru": "влияние, воздействие",
+   "def": "(noun) a strong effect on someone or something",
+   "ex": "Tourism has a significant impact on the local environment.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "labour market",
+   "ipa": "/ˈleɪbə ˌmɑːkɪt/",
+   "ru": "рынок труда",
+   "def": "(noun) the supply of people available for work compared with the jobs available",
+   "ex": "Graduates are entering a highly competitive labour market.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "leading cause",
+   "ipa": "/ˈliːdɪŋ ˌkɔːz/",
+   "ru": "основная причина",
+   "def": "(noun phrase) the most common or important cause of something",
+   "ex": "Heart disease is the leading cause of death worldwide.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "myriad",
+   "ipa": "/ˈmɪriəd/",
+   "ru": "множество, огромное количество",
+   "def": "(noun) a very large number of things; (adj) countless",
+   "ex": "The internet offers a myriad of learning opportunities.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "number of",
+   "ipa": "/ˈnʌmbər əv/",
+   "ru": "количество (исчисляемого)",
+   "def": "(phrase) used with plural countable nouns to talk about how many there are",
+   "ex": "The number of students studying abroad has doubled.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "obstacle",
+   "ipa": "/ˈɒbstəkl/",
+   "ru": "препятствие",
+   "def": "(noun) something that blocks your way or makes progress difficult",
+   "ex": "Cost is the main obstacle to wider use of electric cars.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "odds",
+   "ipa": "/ɒdz/",
+   "ru": "вероятность, шансы",
+   "def": "(noun, plural) the probability that something will happen",
+   "ex": "The odds of winning the lottery are extremely low.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "pattern",
+   "ipa": "/ˈpætn/",
+   "ru": "закономерность, повторяющаяся схема",
+   "def": "(noun) a regular way in which something happens or is done",
+   "ex": "The data reveal a clear pattern of rising temperatures.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "purpose",
+   "ipa": "/ˈpɜːpəs/",
+   "ru": "цель, назначение",
+   "def": "(noun) the reason why something is done or exists",
+   "ex": "The main purpose of education is to prepare young people for life.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "range of",
+   "ipa": "/ˈreɪndʒ əv/",
+   "ru": "ряд, спектр, диапазон",
+   "def": "(phrase) a number of different things of the same general type",
+   "ex": "Libraries offer a wide range of services.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "regard",
+   "ipa": "/rɪˈɡɑːd/",
+   "ru": "отношение, уважение; рассматривать как",
+   "def": "(noun) respect or attention; (verb) regard something as — to think of it in a particular way",
+   "ex": "Many people regard climate change as the greatest threat to humanity.",
+   "tags": "b2c1-noun b2c1-verb"
+  },
+  {
+   "word": "state of affairs",
+   "ipa": "/ˌsteɪt əv əˈfeəz/",
+   "ru": "положение дел",
+   "def": "(noun phrase) a situation",
+   "ex": "This state of affairs cannot continue indefinitely.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "variety",
+   "ipa": "/vəˈraɪəti/",
+   "ru": "разнообразие, разновидность",
+   "def": "(noun) a number of different types of things; a type of something",
+   "ex": "A variety of factors contribute to obesity.",
+   "tags": "b2c1-noun"
+  },
+  {
+   "word": "witness",
+   "ipa": "/ˈwɪtnəs/",
+   "ru": "свидетель; наблюдать событие",
+   "def": "(noun) a person who sees an event; (verb) to see something happen",
+   "ex": "The last decade has witnessed rapid growth in online shopping.",
+   "tags": "b2c1-noun b2c1-verb"
+  },
+  {
+   "word": "abandon",
+   "ipa": "/əˈbændən/",
+   "ru": "оставлять, бросать, покидать",
+   "def": "(verb) to leave someone or something completely; to stop doing something",
+   "ex": "Many farmers have abandoned the land and moved to cities.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "acknowledge",
+   "ipa": "/əkˈnɒlɪdʒ/",
+   "ru": "признавать, подтверждать",
+   "def": "(verb) to accept or admit that something is true or exists",
+   "ex": "The government has acknowledged the need for reform.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "adapt",
+   "ipa": "/əˈdæpt/",
+   "ru": "приспосабливаться, адаптироваться",
+   "def": "(verb) to change to suit new conditions",
+   "ex": "Older workers may find it harder to adapt to new technology.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "alter",
+   "ipa": "/ˈɔːltə/",
+   "ru": "изменять, видоизменять",
+   "def": "(verb) to change something, usually slightly",
+   "ex": "The internet has altered the way we communicate.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "arise",
+   "ipa": "/əˈraɪz/",
+   "ru": "возникать, появляться",
+   "def": "(verb) (of a problem or situation) to begin to exist",
+   "ex": "Problems arise when rules are not clearly explained.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "be based on",
+   "ipa": "/biː ˈbeɪst ɒn/",
+   "ru": "основываться на",
+   "def": "(phrase) to use something as the starting point or main idea",
+   "ex": "The film is based on a true story.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "be likely to",
+   "ipa": "/biː ˈlaɪkli tə/",
+   "ru": "скорее всего, вероятно",
+   "def": "(phrase) to be expected to do or happen",
+   "ex": "Young drivers are more likely to have accidents.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "be referred to as",
+   "ipa": "/biː rɪˈfɜːd tʊ æz/",
+   "ru": "называться, именоваться",
+   "def": "(phrase) to be called by a particular name",
+   "ex": "This period is often referred to as the digital age.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "be related to",
+   "ipa": "/biː rɪˈleɪtɪd tə/",
+   "ru": "быть связанным с",
+   "def": "(phrase) to be connected with something",
+   "ex": "Many health problems are related to poor diet.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "be replaced by",
+   "ipa": "/biː rɪˈpleɪst baɪ/",
+   "ru": "быть заменённым чем-либо",
+   "def": "(phrase) to have something else take its place",
+   "ex": "Cashiers are increasingly being replaced by self-service machines.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "caution against",
+   "ipa": "/ˈkɔːʃn əˌɡenst/",
+   "ru": "предостерегать от",
+   "def": "(phrasal verb) to warn someone not to do something",
+   "ex": "Experts caution against relying too heavily on technology.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "come across",
+   "ipa": "/ˌkʌm əˈkrɒs/",
+   "ru": "случайно встретить, натолкнуться",
+   "def": "(phrasal verb) to find or meet someone or something by chance",
+   "ex": "I came across an interesting article on urban farming.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "compensate for",
+   "ipa": "/ˈkɒmpenseɪt fə/",
+   "ru": "компенсировать, восполнять",
+   "def": "(verb) to provide something good to balance a loss or problem",
+   "ex": "Higher salaries cannot fully compensate for long working hours.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "compete with",
+   "ipa": "/kəmˈpiːt wɪð/",
+   "ru": "конкурировать с",
+   "def": "(verb) to try to be more successful than someone else",
+   "ex": "Small shops cannot compete with online retailers on price.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "conduct",
+   "ipa": "/kənˈdʌkt/",
+   "ru": "проводить (исследование)",
+   "def": "(verb) to organise and carry out an activity such as research",
+   "ex": "Researchers conducted a survey of 500 teenagers.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "consider",
+   "ipa": "/kənˈsɪdə/",
+   "ru": "рассматривать, считать",
+   "def": "(verb) to think about something carefully; to have an opinion about it",
+   "ex": "Many people consider public transport a basic right.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "declare",
+   "ipa": "/dɪˈkleə/",
+   "ru": "заявлять, объявлять",
+   "def": "(verb) to announce something officially or firmly",
+   "ex": "The city declared a climate emergency in 2019.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "determine",
+   "ipa": "/dɪˈtɜːmɪn/",
+   "ru": "определять, устанавливать",
+   "def": "(verb) to discover the facts about something; to control what happens",
+   "ex": "Genes partly determine how long we live.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "develop",
+   "ipa": "/dɪˈveləp/",
+   "ru": "развивать(ся)",
+   "def": "(verb) to grow or change into something more advanced",
+   "ex": "Children develop language skills very quickly.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "draw attention to",
+   "ipa": "/ˌdrɔː əˈtenʃn tə/",
+   "ru": "привлекать внимание",
+   "def": "(phrase) to make people notice something",
+   "ex": "The campaign draws attention to the problem of food waste.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "emerge",
+   "ipa": "/ɪˈmɜːdʒ/",
+   "ru": "возникать, появляться",
+   "def": "(verb) to appear or become known",
+   "ex": "New evidence has emerged about the causes of the disease.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "encounter",
+   "ipa": "/ɪnˈkaʊntə/",
+   "ru": "сталкиваться с, встречать",
+   "def": "(verb) to experience something, especially a problem",
+   "ex": "International students often encounter culture shock.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "evolve",
+   "ipa": "/ɪˈvɒlv/",
+   "ru": "развиваться, эволюционировать",
+   "def": "(verb) to develop gradually",
+   "ex": "Language constantly evolves over time.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "free someone from",
+   "ipa": "/ˈfriː ˌsʌmwʌn frəm/",
+   "ru": "освободить кого-либо от",
+   "def": "(phrase) to remove something unpleasant or limiting from someone",
+   "ex": "Technology has freed people from many household chores.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "guarantee",
+   "ipa": "/ˌɡærənˈtiː/",
+   "ru": "гарантировать",
+   "def": "(verb) to promise that something will happen or be true",
+   "ex": "A university degree no longer guarantees a good job.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "lead to",
+   "ipa": "/ˈliːd tə/",
+   "ru": "приводить к",
+   "def": "(phrasal verb) to cause something to happen",
+   "ex": "Lack of sleep can lead to serious health problems.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "navigate",
+   "ipa": "/ˈnævɪɡeɪt/",
+   "ru": "ориентироваться, находить путь",
+   "def": "(verb) to find your way through a place or a difficult situation",
+   "ex": "Older people may struggle to navigate online services.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "observe",
+   "ipa": "/əbˈzɜːv/",
+   "ru": "наблюдать, замечать",
+   "def": "(verb) to watch or notice something carefully",
+   "ex": "Scientists observed changes in the animals' behaviour.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "overcome obstacles",
+   "ipa": "/ˌəʊvəˈkʌm ˈɒbstəklz/",
+   "ru": "преодолевать препятствия",
+   "def": "(phrase) to successfully deal with difficulties",
+   "ex": "Immigrants often have to overcome obstacles such as language barriers.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "prescribe",
+   "ipa": "/prɪˈskraɪb/",
+   "ru": "назначать (лекарство)",
+   "def": "(verb) (of a doctor) to say what medicine or treatment someone should have",
+   "ex": "Doctors are prescribing antibiotics too often.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "propose",
+   "ipa": "/prəˈpəʊz/",
+   "ru": "предлагать, выдвигать",
+   "def": "(verb) to suggest a plan or idea for others to consider",
+   "ex": "The council has proposed a ban on cars in the city centre.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "relieve someone of",
+   "ipa": "/rɪˈliːv ˌsʌmwʌn əv/",
+   "ru": "избавить кого-либо от нагрузки, обязанностей",
+   "def": "(phrase) to take a burden, duty or responsibility away from someone",
+   "ex": "Robots could relieve workers of dangerous tasks.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "reveal",
+   "ipa": "/rɪˈviːl/",
+   "ru": "выявлять, раскрывать",
+   "def": "(verb) to make something known that was secret or unknown",
+   "ex": "The survey revealed that most people sleep less than seven hours.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "stir up",
+   "ipa": "/ˌstɜːr ˈʌp/",
+   "ru": "вызывать, провоцировать (реакцию, обсуждение)",
+   "def": "(phrasal verb) to cause strong feelings, argument or trouble",
+   "ex": "The proposal stirred up a heated debate.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "struggle with",
+   "ipa": "/ˈstrʌɡl wɪð/",
+   "ru": "испытывать трудности с; бороться с",
+   "def": "(verb) to find something very difficult to do or deal with",
+   "ex": "Many young people struggle with the cost of housing.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "suffer from",
+   "ipa": "/ˈsʌfə frəm/",
+   "ru": "страдать от",
+   "def": "(verb) to experience pain, illness or a bad situation",
+   "ex": "Millions of people suffer from depression.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "surround",
+   "ipa": "/səˈraʊnd/",
+   "ru": "окружать",
+   "def": "(verb) to be all around something; to be closely connected with it",
+   "ex": "There is still controversy surrounding genetically modified food.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "tailor something to",
+   "ipa": "/ˈteɪlə ˌsʌmθɪŋ tə/",
+   "ru": "адаптировать что-либо под нужды",
+   "def": "(phrase) to make or change something for a particular person or purpose",
+   "ex": "Teachers should tailor lessons to the needs of each student.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "tend to",
+   "ipa": "/ˈtend tə/",
+   "ru": "иметь тенденцию, обычно делать",
+   "def": "(verb) to usually do or be something",
+   "ex": "Older people tend to be more cautious with money.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "treat",
+   "ipa": "/triːt/",
+   "ru": "лечить, проводить лечение",
+   "def": "(verb) to use medicine or care to cure an illness",
+   "ex": "The disease can be treated with antibiotics.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "vanish",
+   "ipa": "/ˈvænɪʃ/",
+   "ru": "исчезать, пропадать",
+   "def": "(verb) to disappear suddenly or completely",
+   "ex": "Many traditional crafts have vanished in the last century.",
+   "tags": "b2c1-verb"
+  },
+  {
+   "word": "allegedly",
+   "ipa": "/əˈledʒɪdli/",
+   "ru": "предположительно, как утверждается",
+   "def": "(adv) used to report something that people say is true but has not been proved",
+   "ex": "The company allegedly ignored safety warnings.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "apparently",
+   "ipa": "/əˈpærəntli/",
+   "ru": "по всей видимости",
+   "def": "(adv) based on what you have heard or read; it seems that",
+   "ex": "Apparently, the new law has had little effect.",
+   "tags": "b2c1-adv v-link"
+  },
+  {
+   "word": "fundamentally",
+   "ipa": "/ˌfʌndəˈmentəli/",
+   "ru": "принципиально, коренным образом",
+   "def": "(adv) in a basic and very important way",
+   "ex": "The internet has fundamentally changed the way we work.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "gradually",
+   "ipa": "/ˈɡrædʒuəli/",
+   "ru": "постепенно",
+   "def": "(adv) slowly, over a period of time",
+   "ex": "The population of the village gradually declined.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "in all probability",
+   "ipa": "/ɪn ˌɔːl ˌprɒbəˈbɪləti/",
+   "ru": "по всей вероятности",
+   "def": "(phrase) very probably",
+   "ex": "In all probability, the trend will continue.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "in comparison",
+   "ipa": "/ɪn kəmˈpærɪsn/",
+   "ru": "в сравнении",
+   "def": "(phrase) when compared with something else",
+   "ex": "In comparison with cars, bicycles produce no emissions.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "in contrast",
+   "ipa": "/ɪn ˈkɒntrɑːst/",
+   "ru": "напротив, в отличие от",
+   "def": "(phrase) used to show a clear difference between two things",
+   "ex": "Sales in Europe fell. In contrast, sales in Asia rose sharply.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "in this regard",
+   "ipa": "/ɪn ˌðɪs rɪˈɡɑːd/",
+   "ru": "в этом отношении, контексте",
+   "def": "(phrase) concerning the thing just mentioned",
+   "ex": "Finland has been very successful in this regard.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "moreover",
+   "ipa": "/mɔːrˈəʊvə/",
+   "ru": "кроме того, более того",
+   "def": "(adv) used to add information that supports what was said before",
+   "ex": "Cycling is cheap. Moreover, it keeps you fit.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "nevertheless",
+   "ipa": "/ˌnevəðəˈles/",
+   "ru": "тем не менее",
+   "def": "(adv) despite what has just been said",
+   "ex": "The plan is expensive. Nevertheless, it is worth trying.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "nonetheless",
+   "ipa": "/ˌnʌnðəˈles/",
+   "ru": "тем не менее",
+   "def": "(adv) despite what has just been said; a formal synonym of nevertheless",
+   "ex": "The results were disappointing; nonetheless, the project continued.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "particularly",
+   "ipa": "/pəˈtɪkjələli/",
+   "ru": "особенно, в частности",
+   "def": "(adv) more than usual; especially",
+   "ex": "This problem is particularly serious in developing countries.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "precisely",
+   "ipa": "/prɪˈsaɪsli/",
+   "ru": "точно, именно",
+   "def": "(adv) exactly; used to emphasise that something is completely true",
+   "ex": "This is precisely why public funding is needed.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "presumably",
+   "ipa": "/prɪˈzjuːməbli/",
+   "ru": "предположительно, вероятно",
+   "def": "(adv) used to say what you think is probably true",
+   "ex": "Presumably, prices will fall as the technology improves.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "roughly",
+   "ipa": "/ˈrʌfli/",
+   "ru": "приблизительно, грубо говоря",
+   "def": "(adv) approximately; not exactly",
+   "ex": "Roughly half of the respondents agreed.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "seemingly",
+   "ipa": "/ˈsiːmɪŋli/",
+   "ru": "по-видимому, на первый взгляд",
+   "def": "(adv) appearing to be true, although it may not be",
+   "ex": "Even seemingly small changes can have a big effect.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "to that extent",
+   "ipa": "/tə ˌðæt ɪkˈstent/",
+   "ru": "до такой степени, в такой мере",
+   "def": "(phrase) to the degree just described",
+   "ex": "The policy reduced traffic, and to that extent it was a success.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "undeniably",
+   "ipa": "/ˌʌndɪˈnaɪəbli/",
+   "ru": "бесспорно, несомненно",
+   "def": "(adv) in a way that cannot be denied",
+   "ex": "Technology has undeniably improved our lives.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "undoubtedly",
+   "ipa": "/ʌnˈdaʊtɪdli/",
+   "ru": "несомненно, без сомнения",
+   "def": "(adv) without any doubt",
+   "ex": "Education is undoubtedly the key to reducing poverty.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "with accuracy",
+   "ipa": "/wɪð ˈækjərəsi/",
+   "ru": "с точностью (чаще with great accuracy)",
+   "def": "(phrase) in a correct and exact way",
+   "ex": "Weather can now be forecast with great accuracy.",
+   "tags": "b2c1-adv"
+  },
+  {
+   "word": "amid",
+   "ipa": "/əˈmɪd/",
+   "ru": "на фоне, посреди",
+   "def": "(prep) in the middle of or during something, especially a difficult situation",
+   "ex": "Prices rose amid growing concerns about the economy.",
+   "tags": "b2c1-prep"
+  },
+  {
+   "word": "despite",
+   "ipa": "/dɪˈspaɪt/",
+   "ru": "несмотря на",
+   "def": "(prep) without being affected by something",
+   "ex": "Despite the high cost, many families choose private schools.",
+   "tags": "b2c1-prep"
+  },
+  {
+   "word": "in spite of",
+   "ipa": "/ɪn ˈspaɪt əv/",
+   "ru": "несмотря на",
+   "def": "(prep) without being affected by something; = despite",
+   "ex": "In spite of the warnings, people continue to smoke.",
+   "tags": "b2c1-prep"
+  },
+  {
+   "word": "regardless of",
+   "ipa": "/rɪˈɡɑːdləs əv/",
+   "ru": "независимо от",
+   "def": "(prep) without being affected or influenced by something",
+   "ex": "Everyone should have access to healthcare regardless of income.",
+   "tags": "b2c1-prep"
+  },
+  {
+   "word": "head towards",
+   "ipa": "/ˈhed təˌwɔːdz/",
+   "ru": "направляться к / идти в сторону",
+   "def": "(phrasal verb) moving or going in the direction of a particular place",
+   "ex": "The path heading towards the lake is closed for repairs.",
+   "tags": "v-map"
+  },
+  {
+   "word": "go off",
+   "ipa": "/ˌɡəʊ ˈɒf/",
+   "ru": "уходить / уезжать; (о дороге) ответвляться",
+   "def": "(phrasal verb) to leave a place and go somewhere else; (of a road) to branch away",
+   "ex": "She's gone off on holiday with Tony.",
+   "tags": "v-map"
+  },
+  {
+   "word": "divide",
+   "ipa": "/dɪˈvaɪd/",
+   "ru": "делить(ся), разделять(ся)",
+   "def": "(verb) to (cause to) separate into parts or groups",
+   "ex": "At the end of the lecture, I'd like all the students to divide into small discussion groups.",
+   "tags": "v-map"
+  },
+  {
+   "word": "reach",
+   "ipa": "/riːtʃ/",
+   "ru": "достигать, добираться до",
+   "def": "(verb) to arrive at a place, especially after spending a long time or a lot of effort travelling",
+   "ex": "We won't reach Miami until five or six o'clock.",
+   "tags": "v-map"
+  },
+  {
+   "word": "pathway",
+   "ipa": "/ˈpɑːθweɪ/",
+   "ru": "тропинка, дорожка",
+   "def": "(noun) a track that a person can walk along",
+   "ex": "New pedestrian pathways are being built alongside the road.",
+   "tags": "v-map"
+  },
+  {
+   "word": "fencing",
+   "ipa": "/ˈfensɪŋ/",
+   "ru": "ограда / забор (материал)",
+   "def": "(noun) a barrier made of wood, metal, or wire that is put up to protect or enclose an area",
+   "ex": "Give us a hand with the new wooden fencing.",
+   "tags": "v-map"
+  },
+  {
+   "word": "bamboo fence",
+   "ipa": "/bæmˌbuː ˈfens/",
+   "ru": "бамбуковый забор",
+   "def": "(noun) a fence made of bamboo; a fence is a structure that divides two areas of land, similar to a wall but made of wood or wire",
+   "ex": "The garden is separated from the road by a bamboo fence.",
+   "tags": "v-map"
+  },
+  {
+   "word": "spade",
+   "ipa": "/speɪd/",
+   "ru": "лопата",
+   "def": "(noun) a tool used for digging, especially soil or sand, with a long handle and a flat blade",
+   "ex": "He dug the vegetable bed with a garden spade.",
+   "tags": "v-garden"
+  },
+  {
+   "word": "beehive",
+   "ipa": "/ˈbiːhaɪv/",
+   "ru": "улей",
+   "def": "(noun) a container shaped like a box in which bees are kept so that their honey can be collected",
+   "ex": "We keep two beehives at the bottom of the garden.",
+   "tags": "v-garden"
+  },
+  {
+   "word": "muddy",
+   "ipa": "/ˈmʌdi/",
+   "ru": "грязный (в грязи)",
+   "def": "(adj) covered by or containing mud (wet, sticky earth)",
+   "ex": "Don't bring those muddy boots inside!",
+   "tags": "v-garden"
+  },
+  {
+   "word": "bark",
+   "ipa": "/bɑːk/",
+   "ru": "кора (дерева); лаять",
+   "def": "(noun) the hard outer covering of a tree; (verb) (of a dog) to make a loud short sound",
+   "ex": "The bark of the old oak tree was rough and dark.",
+   "tags": "v-garden"
+  },
+  {
+   "word": "charcoal",
+   "ipa": "/ˈtʃɑːkəʊl/",
+   "ru": "древесный уголь",
+   "def": "(noun) a hard, black substance similar to coal that can be used as fuel or, in the form of sticks, to draw with",
+   "ex": "We bought a bag of charcoal for the barbecue.",
+   "tags": "v-garden"
+  },
+  {
+   "word": "get rid of",
+   "ipa": "/ˌɡet ˈrɪd əv/",
+   "ru": "избавляться от",
+   "def": "(phrase) to remove or throw away something unwanted",
+   "ex": "That cream got rid of my skin rash.",
+   "tags": "v-garden"
+  },
+  {
+   "word": "fungus",
+   "ipa": "/ˈfʌŋɡəs/",
+   "ru": "грибок, гриб",
+   "def": "(noun, pl. fungi) any member of a large group of organisms that includes mushrooms, moulds, mildews and yeasts",
+   "ex": "Mushrooms and moulds are everyday examples of a fungus.",
+   "tags": "v-garden"
+  },
+  {
+   "word": "apron",
+   "ipa": "/ˈeɪprən/",
+   "ru": "фартук",
+   "def": "(noun) a piece of clothing worn over the front of the body to keep clothes clean while working",
+   "ex": "The chefs put on their aprons before they started cooking.",
+   "tags": "v-food"
+  },
+  {
+   "word": "catering industry",
+   "ipa": "/ˈkeɪtərɪŋ ˌɪndəstri/",
+   "ru": "общепит, ресторанный бизнес",
+   "def": "(noun) the business of making or serving food",
+   "ex": "I've always wanted to work in the catering industry.",
+   "tags": "v-food"
+  },
+  {
+   "word": "be sourced from",
+   "ipa": "/biː ˈsɔːst frəm/",
+   "ru": "поставляться из, закупаться у",
+   "def": "(phrase) to be got from a particular place",
+   "ex": "Where possible, the produce used in our restaurant is sourced from local farms.",
+   "tags": "v-food"
+  },
+  {
+   "word": "turn ripe",
+   "ipa": "/ˌtɜːn ˈraɪp/",
+   "ru": "созревать, становиться спелым",
+   "def": "(phrase) (of fruit or crops) to become completely developed and ready to be collected or eaten",
+   "ex": "Those bananas aren't ripe yet - they will turn ripe in a few days.",
+   "tags": "v-food"
+  },
+  {
+   "word": "ethylene",
+   "ipa": "/ˈeθɪliːn/",
+   "ru": "этилен",
+   "def": "(noun) a gas with a slightly sweet smell that burns easily, used in industry and to make fruit ripe",
+   "ex": "Bananas produce ethylene, which helps other fruit turn ripe.",
+   "tags": "v-food"
+  },
+  {
+   "word": "edible patches",
+   "ipa": "/ˌedəbl ˈpætʃɪz/",
+   "ru": "съедобные наклейки / пластинки",
+   "def": "(noun phrase) small pieces of material that are safe to eat; edible = suitable or safe for eating",
+   "ex": "Edible patches on fruit can keep it fresh for longer.",
+   "tags": "v-food"
+  },
+  {
+   "word": "carbon dioxide emissions",
+   "ipa": "/ˌkɑːbən daɪˌɒksaɪd iˈmɪʃnz/",
+   "ru": "выбросы углекислого газа",
+   "def": "(noun phrase) CO₂ sent out into the air, e.g. by cars and factories",
+   "ex": "Reducing energy consumption would help control carbon dioxide emissions.",
+   "tags": "v-env"
+  },
+  {
+   "word": "landfill site",
+   "ipa": "/ˈlændfɪl saɪt/",
+   "ru": "мусорный полигон, свалка",
+   "def": "(noun) a place where large amounts of rubbish are buried",
+   "ex": "Most plastic still ends up in landfill sites.",
+   "tags": "v-env"
+  },
+  {
+   "word": "cut down on",
+   "ipa": "/ˌkʌt ˈdaʊn ɒn/",
+   "ru": "сокращать (потребление)",
+   "def": "(phrasal verb) to do or use less of something",
+   "ex": "I'm trying to cut down on caffeine.",
+   "tags": "v-env"
+  },
+  {
+   "word": "local council",
+   "ipa": "/ˌləʊkl ˈkaʊnsl/",
+   "ru": "местный совет",
+   "def": "(noun) a group of people elected to be responsible for the government of a town, city, or other area",
+   "ex": "The local council decided to build a new park in the neighbourhood.",
+   "tags": "v-eco"
+  },
+  {
+   "word": "overseas",
+   "ipa": "/ˌəʊvəˈsiːz/",
+   "ru": "за границей, за рубежом",
+   "def": "(adj/adv) in, from, or to other countries",
+   "ex": "We need to open up overseas markets.",
+   "tags": "v-eco"
+  },
+  {
+   "word": "foreign",
+   "ipa": "/ˈfɒrən/",
+   "ru": "иностранный, зарубежный",
+   "def": "(adj) belonging or connected to a country that is not your own",
+   "ex": "Spain was the first foreign country she had visited.",
+   "tags": "v-eco"
+  },
+  {
+   "word": "forecast",
+   "ipa": "/ˈfɔːkɑːst/",
+   "ru": "прогноз",
+   "def": "(noun) a statement of what is judged likely to happen in the future, especially the expected weather",
+   "ex": "The forecast said it was going to rain later today.",
+   "tags": "v-eco"
+  },
+  {
+   "word": "priest",
+   "ipa": "/priːst/",
+   "ru": "священник, жрец",
+   "def": "(noun) a person trained to perform religious duties in the Christian Church, or a person with particular duties in some other religions",
+   "ex": "In ancient Egypt, priests were among the most powerful people.",
+   "tags": "v-hist"
+  },
+  {
+   "word": "fortification",
+   "ipa": "/ˌfɔːtɪfɪˈkeɪʃn/",
+   "ru": "укрепление, фортификация",
+   "def": "(noun) strong walls, towers, etc. that are built to protect a place",
+   "ex": "Some of the old fortifications still exist.",
+   "tags": "v-hist"
+  },
+  {
+   "word": "revival",
+   "ipa": "/rɪˈvaɪvl/",
+   "ru": "возрождение",
+   "def": "(noun) the process of becoming more active or popular again",
+   "ex": "Recently there has been a revival of interest in ancient music.",
+   "tags": "v-hist"
+  },
+  {
+   "word": "craftsmanship",
+   "ipa": "/ˈkrɑːftsmənʃɪp/",
+   "ru": "мастерство (ремесленное)",
+   "def": "(noun) skill at making things",
+   "ex": "The jewellery showed exquisite craftsmanship.",
+   "tags": "v-hist"
+  },
+  {
+   "word": "rise into the air",
+   "ipa": "/ˌraɪz ˌɪntə ðiː ˈeə/",
+   "ru": "подниматься в воздух",
+   "def": "(phrase) to move upwards",
+   "ex": "The balloon rose gently into the air.",
+   "tags": "v-hist"
+  },
+  {
+   "word": "handle",
+   "ipa": "/ˈhændl/",
+   "ru": "ручка, рукоятка",
+   "def": "(noun) a part of an object designed for holding, moving, or carrying it easily",
+   "ex": "The door handle was made of brass.",
+   "tags": "v-hist"
+  },
+  {
+   "word": "rattle",
+   "ipa": "/ˈrætl/",
+   "ru": "треск, дребезжание",
+   "def": "(noun) a sound similar to a series of quickly repeated knocks; (verb) to make this sound",
+   "ex": "From across the town came the rattle of machine-gun fire.",
+   "tags": "v-sounds"
+  },
+  {
+   "word": "clatter",
+   "ipa": "/ˈklætə/",
+   "ru": "греметь, стучать",
+   "def": "(verb) to make continuous loud noises by hitting hard objects against each other",
+   "ex": "Don't clatter the dishes - you'll wake the baby up.",
+   "tags": "v-sounds"
+  },
+  {
+   "word": "suddenly",
+   "ipa": "/ˈsʌdənli/",
+   "ru": "внезапно, вдруг",
+   "def": "(adv) quickly and unexpectedly",
+   "ex": "Suddenly, the door opened and a man walked in.",
+   "tags": "v-link"
+  },
+  {
+   "word": "obvious",
+   "ipa": "/ˈɒbviəs/",
+   "ru": "очевидный",
+   "def": "(adj) easy to see, recognize, or understand",
+   "ex": "It was obvious that she was upset.",
+   "tags": "v-link"
+  },
+  {
+   "word": "eventually",
+   "ipa": "/ɪˈventʃuəli/",
+   "ru": "в конце концов, в итоге",
+   "def": "(adv) in the end, especially after a long time or a lot of effort, problems, etc.",
+   "ex": "After months of searching, she eventually found a job.",
+   "tags": "v-link"
+  },
+  {
+   "word": "frequently",
+   "ipa": "/ˈfriːkwəntli/",
+   "ru": "часто",
+   "def": "(adv) often",
+   "ex": "The buses run less frequently on Sundays.",
+   "tags": "v-link"
+  },
+  {
+   "word": "ought to",
+   "ipa": "/ˈɔːt tə/",
+   "ru": "следует, должен (бы)",
+   "def": "(modal verb) used to say what is necessary or would be a good thing to do",
+   "ex": "You ought to be kinder to him.",
+   "tags": "v-link"
+  },
+  {
+   "word": "advisable",
+   "ipa": "/ədˈvaɪzəbl/",
+   "ru": "рекомендуемый, целесообразный",
+   "def": "(adj) if something is advisable, it will avoid problems if you do it",
+   "ex": "It's advisable to book seats at least a week in advance.",
+   "tags": "v-link"
+  },
+  {
+   "word": "fair enough",
+   "ipa": "/ˌfeər ɪˈnʌf/",
+   "ru": "справедливо, понятно, ладно",
+   "def": "(phrase) something you say to show that you understand why someone has done or said something",
+   "ex": "\"I'm annoyed with him because he behaved so badly.\" - \"Fair enough.\"",
+   "tags": "v-link l-phrase"
+  },
+  {
+   "word": "encourage",
+   "ipa": "/ɪnˈkʌrɪdʒ/",
+   "ru": "поощрять, побуждать",
+   "def": "(verb) to make someone more likely to do something, or something more likely to happen",
+   "ex": "We were encouraged to learn foreign languages at school.",
+   "tags": "v-link"
+  },
+  {
+   "word": "what concerns me above all else",
+   "ipa": "/ˌwɒt kənˈsɜːnz miː əˌbʌv ɔːl ˈels/",
+   "ru": "что беспокоит меня больше всего",
+   "def": "(phrase) used to introduce your main worry; concern = to cause worry to someone",
+   "ex": "What concerns me above all else is the cost of the project.",
+   "tags": "v-link"
+  },
+  {
+   "word": "suspect",
+   "ipa": "/səˈspekt/",
+   "ru": "подозревать, предполагать",
+   "def": "(verb) to think or believe something to be true or probable",
+   "ex": "So far, the police do not suspect foul play.",
+   "tags": "v-link"
+  },
+  {
+   "word": "work out as",
+   "ipa": "/ˌwɜːk ˈaʊt æz/",
+   "ru": "получается, выходит (при подсчёте)",
+   "def": "(phrasal verb) to be the result of a calculation",
+   "ex": "The total cost works out as about £20 per person.",
+   "tags": "v-link"
+  },
+  {
+   "word": "investigate",
+   "ipa": "/ɪnˈvestɪɡeɪt/",
+   "ru": "расследовать, исследовать",
+   "def": "(verb) to examine a crime, problem, statement, etc. carefully, especially to discover the truth",
+   "ex": "Police are investigating allegations of corruption.",
+   "tags": "v-link"
+  },
+  {
+   "word": "mention",
+   "ipa": "/ˈmenʃn/",
+   "ru": "упоминать",
+   "def": "(verb) to refer to someone or something, often giving little detail",
+   "ex": "I'll mention your ideas to Jacinta.",
+   "tags": "v-link"
+  },
+  {
+   "word": "it's a matter of habit",
+   "ipa": "/ɪts ə ˌmætər əv ˈhæbɪt/",
+   "ru": "дело привычки",
+   "def": "(phrase) something done regularly and automatically without thinking about it",
+   "ex": "The way you take notes is only a matter of habit.",
+   "tags": "v-link"
+  },
+  {
+   "word": "questionnaire",
+   "ipa": "/ˌkwestʃəˈneə/",
+   "ru": "анкета, опросник",
+   "def": "(noun) a set of written questions with a choice of answers, used for a survey",
+   "ex": "Please complete this brief questionnaire to give us feedback on the course.",
+   "tags": "v-link"
+  },
+  {
+   "word": "nerve-racking",
+   "ipa": "/ˈnɜːv rækɪŋ/",
+   "ru": "нервный, вызывающий сильный стресс",
+   "def": "(adj) making you feel very nervous and worried",
+   "ex": "Exams are always nerve-racking for me.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "stress out",
+   "ipa": "/ˌstres ˈaʊt/",
+   "ru": "сильно нервничать",
+   "def": "(phrasal verb) to become very anxious or worried",
+   "ex": "I'm trying not to stress out too much before the test.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "keep your nerves under control",
+   "ipa": "/ˌkiːp jə ˈnɜːvz ˌʌndə kənˈtrəʊl/",
+   "ru": "держать себя в руках",
+   "def": "(phrase) to stay calm in a stressful situation",
+   "ex": "Try to keep your nerves under control during the interview.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "crabby",
+   "ipa": "/ˈkræbi/",
+   "ru": "раздражительный, ворчливый",
+   "def": "(adj, informal) easily annoyed and in a bad mood",
+   "ex": "She always gets crabby if she doesn't get enough sleep.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "cranky",
+   "ipa": "/ˈkræŋki/",
+   "ru": "капризный, раздражительный",
+   "def": "(adj, informal) easily annoyed or bad-tempered, often because of being tired, hungry or unwell",
+   "ex": "The baby is very cranky because she needs a nap.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "grumpy",
+   "ipa": "/ˈɡrʌmpi/",
+   "ru": "ворчливый, не в духе",
+   "def": "(adj) in a slightly angry mood because you are annoyed or tired",
+   "ex": "Don't talk to him yet - he's grumpy before his morning coffee.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "groggy",
+   "ipa": "/ˈɡrɒɡi/",
+   "ru": "вялый, сонный, «ватный»",
+   "def": "(adj) weak and unable to think clearly, e.g. after waking up or being ill",
+   "ex": "I felt groggy all morning after a bad night's sleep.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "be content with",
+   "ipa": "/biː kənˈtent wɪð/",
+   "ru": "быть довольным чем-либо",
+   "def": "(phrase) to be happy and satisfied with what you have",
+   "ex": "I've recently been content with my life because I'm not wasting my time.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "clingy",
+   "ipa": "/ˈklɪŋi/",
+   "ru": "прилипчивый, навязчивый",
+   "def": "(adj) staying too close to someone and depending on them too much for emotional support or attention",
+   "ex": "My dog gets clingy and follows me everywhere during a thunderstorm.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "radiate confidence",
+   "ipa": "/ˌreɪdieɪt ˈkɒnfɪdəns/",
+   "ru": "излучать уверенность",
+   "def": "(phrase) to show a lot of confidence through your behaviour, looks or body language",
+   "ex": "She walked into the interview room radiating confidence.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "a nervous wreck",
+   "ipa": "/ə ˌnɜːvəs ˈrek/",
+   "ru": "комок нервов",
+   "def": "(noun phrase) someone who is extremely anxious, worried or exhausted",
+   "ex": "I was a nervous wreck before my job interview.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "anxious",
+   "ipa": "/ˈæŋkʃəs/",
+   "ru": "тревожный, обеспокоенный",
+   "def": "(adj) worried and nervous about something uncertain",
+   "ex": "I usually feel anxious when I'm taking an exam.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "anxiety",
+   "ipa": "/æŋˈzaɪəti/",
+   "ru": "тревога, тревожность",
+   "def": "(noun) a feeling of worry and nervousness",
+   "ex": "Regular exercise can help reduce anxiety.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "drained",
+   "ipa": "/dreɪnd/",
+   "ru": "выжатый, без сил",
+   "def": "(adj) mentally or emotionally very tired",
+   "ex": "You look completely drained - why don't you go to bed?",
+   "tags": "l-feel"
+  },
+  {
+   "word": "draining",
+   "ipa": "/ˈdreɪnɪŋ/",
+   "ru": "изматывающий",
+   "def": "(adj) making you feel very tired",
+   "ex": "Constantly thinking about exams is really draining.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "exhausted",
+   "ipa": "/ɪɡˈzɔːstɪd/",
+   "ru": "измотанный",
+   "def": "(adj) extremely tired",
+   "ex": "After the twelve-hour shift, she was completely exhausted.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "apathy",
+   "ipa": "/ˈæpəθi/",
+   "ru": "апатия",
+   "def": "(noun) a lack of interest, enthusiasm or energy",
+   "ex": "Voter apathy is a growing problem in many countries.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "apathetic",
+   "ipa": "/ˌæpəˈθetɪk/",
+   "ru": "апатичный",
+   "def": "(adj) showing no interest or energy",
+   "ex": "Teenagers are often described as apathetic about politics.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "burnout",
+   "ipa": "/ˈbɜːnaʊt/",
+   "ru": "выгорание",
+   "def": "(noun) extreme tiredness caused by working too hard for too long",
+   "ex": "Many teachers are suffering from burnout.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "burnt out",
+   "ipa": "/ˌbɜːnt ˈaʊt/",
+   "ru": "выгоревший",
+   "def": "(adj) extremely tired and unable to work well because of too much work or stress",
+   "ex": "After three years without a holiday, he was completely burnt out.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "annoyed at",
+   "ipa": "/əˈnɔɪd æt/",
+   "ru": "раздражённый (на кого-то)",
+   "def": "(adj) slightly angry with someone",
+   "ex": "My brother was constantly annoyed at me when he was little.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "frustrated",
+   "ipa": "/frʌˈstreɪtɪd/",
+   "ru": "раздосадованный",
+   "def": "(adj) annoyed because you cannot change or achieve something",
+   "ex": "I get frustrated when my computer is slow.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "grateful",
+   "ipa": "/ˈɡreɪtfl/",
+   "ru": "благодарный",
+   "def": "(adj) feeling or showing thanks; = thankful",
+   "ex": "I'm really grateful for all your help.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "embarrassing",
+   "ipa": "/ɪmˈbærəsɪŋ/",
+   "ru": "неловкий, стыдный",
+   "def": "(adj) making you feel shy, ashamed or awkward in front of others",
+   "ex": "It was so embarrassing when I forgot her name.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "get upset",
+   "ipa": "/ˌɡet ʌpˈset/",
+   "ru": "расстроиться",
+   "def": "(phrase) to become unhappy or worried",
+   "ex": "I can get upset because of something annoying.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "miserable",
+   "ipa": "/ˈmɪzrəbl/",
+   "ru": "несчастный, жалкий",
+   "def": "(adj) very unhappy",
+   "ex": "I'll be miserable if I fail this exam.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "get offended",
+   "ipa": "/ˌɡet əˈfendɪd/",
+   "ru": "обидеться",
+   "def": "(phrase) to feel upset because someone has been rude or unkind",
+   "ex": "He gets offended very easily.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "proud of",
+   "ipa": "/ˈpraʊd əv/",
+   "ru": "гордый (чем-либо), гордиться",
+   "def": "(adj) feeling pleased about something you or someone close to you has done",
+   "ex": "I am so proud of you!",
+   "tags": "l-feel"
+  },
+  {
+   "word": "fulfilling",
+   "ipa": "/fʊlˈfɪlɪŋ/",
+   "ru": "приносящий удовлетворение",
+   "def": "(adj) making you feel happy and satisfied",
+   "ex": "Studying can be really fulfilling.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "carefree",
+   "ipa": "/ˈkeəfriː/",
+   "ru": "беззаботный",
+   "def": "(adj) having no worries or problems",
+   "ex": "I miss the carefree days of childhood.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "nostalgic",
+   "ipa": "/nɒˈstældʒɪk/",
+   "ru": "ностальгический",
+   "def": "(adj) feeling happy and a little sad when remembering the past",
+   "ex": "Old photos always make me feel nostalgic.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "inspire",
+   "ipa": "/ɪnˈspaɪə/",
+   "ru": "вдохновлять",
+   "def": "(verb) to make someone feel that they want to do something and can do it",
+   "ex": "Her story inspired me to start running.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "inspiration",
+   "ipa": "/ˌɪnspəˈreɪʃn/",
+   "ru": "вдохновение",
+   "def": "(noun) something that gives you new ideas or makes you want to do something",
+   "ex": "I clean my room only when I feel a bit of inspiration.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "soothe",
+   "ipa": "/suːð/",
+   "ru": "успокаивать",
+   "def": "(verb) to make someone feel calm or less worried",
+   "ex": "Listening to music helps me soothe my nervous system.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "be closed off",
+   "ipa": "/biː ˌkləʊzd ˈɒf/",
+   "ru": "быть замкнутым",
+   "def": "(phrase) to avoid emotional connection with others",
+   "ex": "He seems closed off and rarely talks about his feelings.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "relate to",
+   "ipa": "/rɪˈleɪt tə/",
+   "ru": "понимать, сопереживать, узнавать себя",
+   "def": "(phrasal verb) to understand or identify with someone's situation or feelings",
+   "ex": "I can really relate to this picture.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "vent to",
+   "ipa": "/ˈvent tə/",
+   "ru": "выговориться, пожаловаться",
+   "def": "(phrase) to express strong negative feelings to someone",
+   "ex": "I was venting to my friend about school.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "worry about",
+   "ipa": "/ˈwʌri əˌbaʊt/",
+   "ru": "беспокоиться о",
+   "def": "(verb) to keep thinking about problems or bad things that might happen",
+   "ex": "As I got older, I stopped worrying about other people's opinions.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "adore",
+   "ipa": "/əˈdɔː/",
+   "ru": "обожать",
+   "def": "(verb) to love or like someone or something very much",
+   "ex": "I'm the kind of person who adores music.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "admire",
+   "ipa": "/ədˈmaɪə/",
+   "ru": "восхищаться",
+   "def": "(verb) to respect and approve of someone or something",
+   "ex": "I really admire people who speak several languages.",
+   "tags": "l-feel"
+  },
+  {
+   "word": "catch up on sleep",
+   "ipa": "/ˌkætʃ ʌp ɒn ˈsliːp/",
+   "ru": "отоспаться",
+   "def": "(phrase) to sleep more to make up for not sleeping enough before",
+   "ex": "I managed to catch up on sleep at the weekend.",
+   "tags": "l-health"
+  },
+  {
+   "word": "sleep in",
+   "ipa": "/ˌsliːp ˈɪn/",
+   "ru": "поспать подольше",
+   "def": "(phrasal verb) to stay in bed later than usual in the morning",
+   "ex": "I like to sleep in on Sundays.",
+   "tags": "l-health"
+  },
+  {
+   "word": "oversleep",
+   "ipa": "/ˌəʊvəˈsliːp/",
+   "ru": "проспать",
+   "def": "(verb) to sleep longer than you intended",
+   "ex": "I overslept and missed the bus.",
+   "tags": "l-health"
+  },
+  {
+   "word": "sleep debt",
+   "ipa": "/ˈsliːp det/",
+   "ru": "недосып",
+   "def": "(noun) the amount of sleep you have lost over a period of time",
+   "ex": "I don't carry any more sleep debt.",
+   "tags": "l-health"
+  },
+  {
+   "word": "well-rested",
+   "ipa": "/ˌwel ˈrestɪd/",
+   "ru": "отдохнувший, выспавшийся",
+   "def": "(adj) feeling fresh and energetic because you got enough sleep",
+   "ex": "You need to be well-rested before your final exam.",
+   "tags": "l-health"
+  },
+  {
+   "word": "lack of sleep",
+   "ipa": "/ˌlæk əv ˈsliːp/",
+   "ru": "недостаток сна",
+   "def": "(noun phrase) not having enough sleep",
+   "ex": "Lack of sleep affects concentration and mood.",
+   "tags": "l-health"
+  },
+  {
+   "word": "stick to a diet",
+   "ipa": "/ˌstɪk tʊ ə ˈdaɪət/",
+   "ru": "придерживаться диеты",
+   "def": "(phrase) to continue eating in a planned way",
+   "ex": "I'm trying really hard to stick to a balanced diet.",
+   "tags": "l-health"
+  },
+  {
+   "word": "junk food",
+   "ipa": "/ˈdʒʌŋk fuːd/",
+   "ru": "вредная еда, фастфуд",
+   "def": "(noun) food that is unhealthy but quick and easy to eat",
+   "ex": "If you eat only junk food, your health will get worse.",
+   "tags": "l-health"
+  },
+  {
+   "word": "tone up",
+   "ipa": "/ˌtəʊn ˈʌp/",
+   "ru": "подтянуть тело",
+   "def": "(phrasal verb) to make your body firmer and stronger through exercise",
+   "ex": "I go to the gym to tone up.",
+   "tags": "l-health"
+  },
+  {
+   "word": "bulk up",
+   "ipa": "/ˌbʌlk ˈʌp/",
+   "ru": "набрать мышечную массу",
+   "def": "(phrasal verb) to gain muscle and weight",
+   "ex": "He's eating more protein to bulk up.",
+   "tags": "l-health"
+  },
+  {
+   "word": "get shredded",
+   "ipa": "/ˌɡet ˈʃredɪd/",
+   "ru": "«высушиться», получить рельеф",
+   "def": "(phrase, informal) to lose fat so that your muscles are very visible",
+   "ex": "He wants to get shredded before summer.",
+   "tags": "l-health"
+  },
+  {
+   "word": "shed some kilos",
+   "ipa": "/ˌʃed səm ˈkiːləʊz/",
+   "ru": "сбросить пару кило",
+   "def": "(phrase) to lose some weight",
+   "ex": "I'd like to shed some kilos before the holidays.",
+   "tags": "l-health"
+  },
+  {
+   "word": "keep fit",
+   "ipa": "/ˌkiːp ˈfɪt/",
+   "ru": "поддерживать форму",
+   "def": "(phrase) to stay healthy and strong through exercise",
+   "ex": "I always try to keep fit by exercising and eating healthy food.",
+   "tags": "l-health"
+  },
+  {
+   "word": "gym rat",
+   "ipa": "/ˈdʒɪm ræt/",
+   "ru": "фанат спортзала",
+   "def": "(noun, informal) someone who spends a lot of time exercising at the gym",
+   "ex": "My brother is a real gym rat - he trains every day.",
+   "tags": "l-health"
+  },
+  {
+   "word": "sore",
+   "ipa": "/sɔː/",
+   "ru": "болящий (о мышцах, горле)",
+   "def": "(adj) painful, especially from injury or too much use",
+   "ex": "My muscles are really sore from that basketball game.",
+   "tags": "l-health"
+  },
+  {
+   "word": "sore throat",
+   "ipa": "/ˌsɔː ˈθrəʊt/",
+   "ru": "боль в горле",
+   "def": "(noun) a painful throat, often a sign of a cold",
+   "ex": "I have a cough and a sore throat.",
+   "tags": "l-health"
+  },
+  {
+   "word": "blocked nose",
+   "ipa": "/ˌblɒkt ˈnəʊz/",
+   "ru": "заложенный нос",
+   "def": "(noun) a nose you cannot breathe through because of a cold",
+   "ex": "My nose is blocked, so I use a nasal spray.",
+   "tags": "l-health"
+  },
+  {
+   "word": "runny nose",
+   "ipa": "/ˌrʌni ˈnəʊz/",
+   "ru": "насморк (течёт из носа)",
+   "def": "(noun) a nose that produces a lot of liquid because of a cold",
+   "ex": "Kids often have runny noses in winter.",
+   "tags": "l-health"
+  },
+  {
+   "word": "blow your nose",
+   "ipa": "/ˌbləʊ jə ˈnəʊz/",
+   "ru": "сморкаться",
+   "def": "(phrase) to clear your nose by forcing air out through it",
+   "ex": "I want to blow my nose all the time.",
+   "tags": "l-health"
+  },
+  {
+   "word": "nasal spray",
+   "ipa": "/ˈneɪzl spreɪ/",
+   "ru": "назальный спрей",
+   "def": "(noun) medicine that you spray into your nose",
+   "ex": "You can get addicted to nasal sprays.",
+   "tags": "l-health"
+  },
+  {
+   "word": "fever",
+   "ipa": "/ˈfiːvə/",
+   "ru": "жар, высокая температура",
+   "def": "(noun) a higher body temperature than normal, caused by illness",
+   "ex": "Do you have a fever?",
+   "tags": "l-health"
+  },
+  {
+   "word": "nauseous",
+   "ipa": "/ˈnɔːziəs/",
+   "ru": "испытывающий тошноту",
+   "def": "(adj) feeling that you are going to vomit",
+   "ex": "I feel a bit nauseous after the bus ride.",
+   "tags": "l-health"
+  },
+  {
+   "word": "stomach ache",
+   "ipa": "/ˈstʌmək eɪk/",
+   "ru": "боль в животе",
+   "def": "(noun) a pain in your stomach",
+   "ex": "I had a stomach ache after eating those dumplings.",
+   "tags": "l-health"
+  },
+  {
+   "word": "feel off",
+   "ipa": "/ˌfiːl ˈɒf/",
+   "ru": "чувствовать себя неважно",
+   "def": "(phrase, informal) to feel slightly ill; (of food) to be a bit off = not fresh",
+   "ex": "I'm feeling a bit off today.",
+   "tags": "l-health"
+  },
+  {
+   "word": "be allergic to",
+   "ipa": "/biː əˈlɜːdʒɪk tə/",
+   "ru": "иметь аллергию на",
+   "def": "(phrase) to have a bad physical reaction to something",
+   "ex": "I'm allergic to poplar fluff.",
+   "tags": "l-health"
+  },
+  {
+   "word": "allergic reaction",
+   "ipa": "/əˌlɜːdʒɪk riˈækʃn/",
+   "ru": "аллергическая реакция",
+   "def": "(noun) the way your body reacts badly to something you are allergic to",
+   "ex": "Some nuts can cause a serious allergic reaction.",
+   "tags": "l-health"
+  },
+  {
+   "word": "be diagnosed with",
+   "ipa": "/biː ˌdaɪəɡˈnəʊzd wɪð/",
+   "ru": "получить диагноз",
+   "def": "(phrase) to be told by a doctor that you have a particular illness",
+   "ex": "I was diagnosed with sinusitis.",
+   "tags": "l-health"
+  },
+  {
+   "word": "on sick leave",
+   "ipa": "/ɒn ˈsɪk liːv/",
+   "ru": "на больничном",
+   "def": "(phrase) officially away from work or school because of illness",
+   "ex": "I'll be on sick leave till Monday.",
+   "tags": "l-health"
+  },
+  {
+   "word": "bounce back",
+   "ipa": "/ˌbaʊns ˈbæk/",
+   "ru": "поправиться, прийти в себя",
+   "def": "(phrasal verb) to return to your usual state after a problem or illness",
+   "ex": "I bounced back pretty quickly after my operation.",
+   "tags": "l-health"
+  },
+  {
+   "word": "get better",
+   "ipa": "/ˌɡet ˈbetə/",
+   "ru": "поправляться",
+   "def": "(phrase) to become healthier after an illness",
+   "ex": "Are you getting better?",
+   "tags": "l-health"
+  },
+  {
+   "word": "medical check-up",
+   "ipa": "/ˌmedɪkl ˈtʃek ʌp/",
+   "ru": "медосмотр",
+   "def": "(noun) an examination by a doctor to check your health",
+   "ex": "I need to do a medical check-up before the new school year.",
+   "tags": "l-health"
+  },
+  {
+   "word": "eye drops",
+   "ipa": "/ˈaɪ drɒps/",
+   "ru": "глазные капли",
+   "def": "(noun) liquid medicine you put into your eyes",
+   "ex": "The doctor told me to use eye drops twice a day.",
+   "tags": "l-health"
+  },
+  {
+   "word": "blurry",
+   "ipa": "/ˈblɜːri/",
+   "ru": "размытый, нечёткий",
+   "def": "(adj) not clear or sharp",
+   "ex": "Without my glasses, everything is blurry.",
+   "tags": "l-health"
+  },
+  {
+   "word": "short-sighted",
+   "ipa": "/ˌʃɔːt ˈsaɪtɪd/",
+   "ru": "близорукий",
+   "def": "(adj) able to see things clearly only when they are close",
+   "ex": "I'm short-sighted, so I wear glasses in class.",
+   "tags": "l-health"
+  },
+  {
+   "word": "physician",
+   "ipa": "/fɪˈzɪʃn/",
+   "ru": "врач, терапевт",
+   "def": "(noun) a doctor, especially one who treats illness with medicine rather than surgery",
+   "ex": "You should see a physician if the pain continues.",
+   "tags": "l-health"
+  },
+  {
+   "word": "paediatrician",
+   "ipa": "/ˌpiːdiəˈtrɪʃn/",
+   "ru": "педиатр",
+   "def": "(noun) a doctor who treats children",
+   "ex": "We took the baby to the paediatrician.",
+   "tags": "l-health"
+  },
+  {
+   "word": "therapist",
+   "ipa": "/ˈθerəpɪst/",
+   "ru": "психотерапевт",
+   "def": "(noun) a person trained to help people with mental or emotional problems by talking",
+   "ex": "Talking to a therapist helped her deal with stress.",
+   "tags": "l-health"
+  },
+  {
+   "word": "shrink",
+   "ipa": "/ʃrɪŋk/",
+   "ru": "мозгоправ (разг.)",
+   "def": "(noun, informal) a psychiatrist or therapist",
+   "ex": "He's been seeing a shrink for a year.",
+   "tags": "l-health"
+  },
+  {
+   "word": "prone to",
+   "ipa": "/ˈprəʊn tə/",
+   "ru": "склонный к, подверженный",
+   "def": "(adj) likely to suffer from or do something, usually something bad",
+   "ex": "I have always been prone to headaches.",
+   "tags": "l-health"
+  },
+  {
+   "word": "break-out",
+   "ipa": "/ˈbreɪk aʊt/",
+   "ru": "высыпание (на коже)",
+   "def": "(noun) a sudden appearance of spots on the skin",
+   "ex": "Stress often causes break-outs on my face.",
+   "tags": "l-health"
+  },
+  {
+   "word": "skinny",
+   "ipa": "/ˈskɪni/",
+   "ru": "худой, тощий",
+   "def": "(adj) very thin",
+   "ex": "I'm the skinniest person in my class.",
+   "tags": "l-health"
+  },
+  {
+   "word": "muscular",
+   "ipa": "/ˈmʌskjələ/",
+   "ru": "мускулистый",
+   "def": "(adj) having large, strong muscles",
+   "ex": "He's quite muscular because he trains a lot.",
+   "tags": "l-health"
+  },
+  {
+   "word": "addicted to",
+   "ipa": "/əˈdɪktɪd tə/",
+   "ru": "зависимый от",
+   "def": "(adj) unable to stop taking or doing something",
+   "ex": "I'm addicted to video games.",
+   "tags": "l-health"
+  },
+  {
+   "word": "addictive",
+   "ipa": "/əˈdɪktɪv/",
+   "ru": "вызывающий привыкание",
+   "def": "(adj) making you want more and more",
+   "ex": "Social media apps are designed to be addictive.",
+   "tags": "l-health"
+  },
+  {
+   "word": "picky eater",
+   "ipa": "/ˌpɪki ˈiːtə/",
+   "ru": "привередливый в еде человек",
+   "def": "(noun) someone who only likes a few kinds of food",
+   "ex": "I'm a picky eater - I can't eat everything on the menu.",
+   "tags": "l-health"
+  },
+  {
+   "word": "sweet tooth",
+   "ipa": "/ˌswiːt ˈtuːθ/",
+   "ru": "сладкоежка",
+   "def": "(noun) if you have a sweet tooth, you like eating sweet things",
+   "ex": "My sister has a real sweet tooth.",
+   "tags": "l-health"
+  },
+  {
+   "word": "pig out on",
+   "ipa": "/ˌpɪɡ ˈaʊt ɒn/",
+   "ru": "объедаться",
+   "def": "(phrasal verb, informal) to eat a very large amount of a specific food",
+   "ex": "We pigged out on pizza after the exam.",
+   "tags": "l-health"
+  },
+  {
+   "word": "herbal tea",
+   "ipa": "/ˌhɜːbl ˈtiː/",
+   "ru": "травяной чай",
+   "def": "(noun) a drink made from dried herbs or flowers",
+   "ex": "I drink camomile tea before bed.",
+   "tags": "l-health"
+  },
+  {
+   "word": "a mess",
+   "ipa": "/ə ˈmes/",
+   "ru": "бардак, беспорядок",
+   "def": "(noun) something untidy, dirty or in a confused state",
+   "ex": "Clean your bedroom - it's a mess!",
+   "tags": "l-daily"
+  },
+  {
+   "word": "declutter",
+   "ipa": "/ˌdiːˈklʌtə/",
+   "ru": "расхламляться",
+   "def": "(verb) to remove things you do not need from a place",
+   "ex": "I spent Sunday decluttering my wardrobe.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "clean up",
+   "ipa": "/ˌkliːn ˈʌp/",
+   "ru": "убраться, прибраться",
+   "def": "(phrasal verb) to make a place clean and tidy",
+   "ex": "Let's clean up before the guests arrive.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "vacuum",
+   "ipa": "/ˈvækjuːm/",
+   "ru": "пылесосить",
+   "def": "(verb) to clean with a vacuum cleaner",
+   "ex": "Do you vacuum the floor every week?",
+   "tags": "l-daily"
+  },
+  {
+   "word": "do the laundry",
+   "ipa": "/ˌduː ðə ˈlɔːndri/",
+   "ru": "стирать, заниматься стиркой",
+   "def": "(phrase) to wash clothes",
+   "ex": "I do the laundry on Saturdays.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "drying rack",
+   "ipa": "/ˈdraɪɪŋ ræk/",
+   "ru": "сушилка для белья",
+   "def": "(noun) a frame you hang wet clothes on to dry",
+   "ex": "Put the wet clothes on the drying rack.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "make the bed",
+   "ipa": "/ˌmeɪk ðə ˈbed/",
+   "ru": "заправлять кровать",
+   "def": "(phrase) to arrange the sheets and covers on a bed neatly",
+   "ex": "I hate making the bed in the morning.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "bedside table",
+   "ipa": "/ˌbedsaɪd ˈteɪbl/",
+   "ru": "прикроватная тумбочка",
+   "def": "(noun) a small table next to a bed",
+   "ex": "My phone is on the bedside table.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "remote control",
+   "ipa": "/rɪˌməʊt kənˈtrəʊl/",
+   "ru": "пульт",
+   "def": "(noun) a device for controlling a TV from a distance",
+   "ex": "Where's the remote control?",
+   "tags": "l-daily"
+  },
+  {
+   "word": "bathtub",
+   "ipa": "/ˈbɑːθtʌb/",
+   "ru": "ванна",
+   "def": "(noun) a long container you fill with water to wash in",
+   "ex": "Our flat has a shower but no bathtub.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "sink",
+   "ipa": "/sɪŋk/",
+   "ru": "раковина",
+   "def": "(noun) a bowl with taps for washing dishes or hands",
+   "ex": "Leave the dishes in the sink.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "plug",
+   "ipa": "/plʌɡ/",
+   "ru": "вилка (электрическая)",
+   "def": "(noun) the part of an electrical cable that connects to the power supply",
+   "ex": "The plug doesn't fit this socket.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "rental flat",
+   "ipa": "/ˈrentl flæt/",
+   "ru": "съёмная квартира",
+   "def": "(noun) a flat that you pay rent to live in",
+   "ex": "We live in a rental flat near the centre.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "block of flats",
+   "ipa": "/ˌblɒk əv ˈflæts/",
+   "ru": "многоквартирный дом",
+   "def": "(noun) a large building divided into flats",
+   "ex": "All the blocks of flats here are made of concrete.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "concrete",
+   "ipa": "/ˈkɒŋkriːt/",
+   "ru": "бетон; бетонный",
+   "def": "(noun) a hard building material made from cement, sand and water",
+   "ex": "The building is made of concrete.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "scented candle",
+   "ipa": "/ˌsentɪd ˈkændl/",
+   "ru": "ароматическая свеча",
+   "def": "(noun) a candle that smells pleasant when it burns",
+   "ex": "She lit a scented candle and relaxed.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "scent",
+   "ipa": "/sent/",
+   "ru": "запах, аромат",
+   "def": "(noun) a pleasant smell",
+   "ex": "I love the scent of tangerines.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "spatula",
+   "ipa": "/ˈspætʃələ/",
+   "ru": "кухонная лопатка",
+   "def": "(noun) a kitchen tool with a wide flat blade for lifting or mixing food",
+   "ex": "Use a spatula to turn the pancakes.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "condensed milk",
+   "ipa": "/kənˌdenst ˈmɪlk/",
+   "ru": "сгущёнка",
+   "def": "(noun) thick sweet milk sold in tins",
+   "ex": "Pancakes with condensed milk are my favourite.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "caviar",
+   "ipa": "/ˈkæviɑː/",
+   "ru": "икра",
+   "def": "(noun) the eggs of certain fish, eaten as an expensive food",
+   "ex": "Caviar is a luxury in most countries.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "fried eggs",
+   "ipa": "/ˌfraɪd ˈeɡz/",
+   "ru": "яичница",
+   "def": "(noun) eggs cooked in hot oil or butter",
+   "ex": "I had fried eggs for breakfast.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "seafood",
+   "ipa": "/ˈsiːfuːd/",
+   "ru": "морепродукты",
+   "def": "(noun) fish and shellfish eaten as food",
+   "ex": "I don't really like seafood.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "pilaf",
+   "ipa": "/ˈpiːlæf/",
+   "ru": "плов",
+   "def": "(noun) a dish of rice cooked with meat and vegetables",
+   "ex": "My grandmother makes the best pilaf.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "tangerine",
+   "ipa": "/ˌtændʒəˈriːn/",
+   "ru": "мандарин",
+   "def": "(noun) a small sweet orange fruit",
+   "ex": "Tangerines always remind me of New Year.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "gingerbread",
+   "ipa": "/ˈdʒɪndʒəbred/",
+   "ru": "имбирный пряник",
+   "def": "(noun) a sweet cake or biscuit flavoured with ginger",
+   "ex": "We bake gingerbread cookies every December.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "Christmas ornaments",
+   "ipa": "/ˈkrɪsməs ˌɔːnəmənts/",
+   "ru": "ёлочные игрушки",
+   "def": "(noun) decorations hung on a Christmas tree",
+   "ex": "We hung glass Christmas ornaments on the tree.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "put up a Christmas tree",
+   "ipa": "/ˌpʊt ʌp ə ˈkrɪsməs triː/",
+   "ru": "поставить ёлку",
+   "def": "(phrase) to set up and decorate a Christmas tree",
+   "ex": "We put up a Christmas tree every year.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "throw a party",
+   "ipa": "/ˌθrəʊ ə ˈpɑːti/",
+   "ru": "устроить вечеринку",
+   "def": "(phrase) to organise a party",
+   "ex": "We're throwing a party for her birthday.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "sleepover",
+   "ipa": "/ˈsliːpəʊvə/",
+   "ru": "ночёвка у друзей",
+   "def": "(noun) a party when children stay the night at a friend's house",
+   "ex": "My brother went to a sleepover.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "slippers",
+   "ipa": "/ˈslɪpəz/",
+   "ru": "домашние тапочки",
+   "def": "(noun) soft comfortable shoes worn indoors",
+   "ex": "I always wear slippers at home.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "puffer coat",
+   "ipa": "/ˈpʌfə kəʊt/",
+   "ru": "пуховик",
+   "def": "(noun) a thick padded winter coat",
+   "ex": "It's so cold that I need my puffer coat.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "windbreaker",
+   "ipa": "/ˈwɪndbreɪkə/",
+   "ru": "ветровка",
+   "def": "(noun) a light jacket that protects you from the wind",
+   "ex": "Take a windbreaker - it's windy by the sea.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "flared jeans",
+   "ipa": "/ˌfleəd ˈdʒiːnz/",
+   "ru": "джинсы-клёш",
+   "def": "(noun) jeans that become wider below the knee",
+   "ex": "Flared jeans are back in fashion.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "comfy",
+   "ipa": "/ˈkʌmfi/",
+   "ru": "удобный, уютный",
+   "def": "(adj, informal) comfortable",
+   "ex": "Wear something comfy for the trip.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "dress up",
+   "ipa": "/ˌdres ˈʌp/",
+   "ru": "наряжаться",
+   "def": "(phrasal verb) to put on smart or fancy clothes",
+   "ex": "We dressed up for the New Year party.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "itchy",
+   "ipa": "/ˈɪtʃi/",
+   "ru": "колючий, зудящий",
+   "def": "(adj) causing a feeling that makes you want to scratch",
+   "ex": "This wool sweater is itchy.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "fuzzy",
+   "ipa": "/ˈfʌzi/",
+   "ru": "пушистый",
+   "def": "(adj) covered in soft short hairs",
+   "ex": "I love my fuzzy socks.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "cosy",
+   "ipa": "/ˈkəʊzi/",
+   "ru": "уютный",
+   "def": "(adj) comfortable, warm and pleasant",
+   "ex": "The café was small and cosy.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "bulky",
+   "ipa": "/ˈbʌlki/",
+   "ru": "громоздкий",
+   "def": "(adj) large and difficult to carry or wear",
+   "ex": "Winter clothes are bulky.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "set an alarm",
+   "ipa": "/ˌset ən əˈlɑːm/",
+   "ru": "поставить будильник",
+   "def": "(phrase) to make a clock or phone ring at a particular time",
+   "ex": "I set an alarm for 7 a.m.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "set a reminder",
+   "ipa": "/ˌset ə rɪˈmaɪndə/",
+   "ru": "поставить напоминание",
+   "def": "(phrase) to make your phone remind you about something",
+   "ex": "I need to set a reminder for the dentist.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "notification",
+   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+   "ru": "уведомление",
+   "def": "(noun) a message that tells you something has happened",
+   "ex": "I turned off notifications during the exam.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "notify",
+   "ipa": "/ˈnəʊtɪfaɪ/",
+   "ru": "уведомлять",
+   "def": "(verb) to officially tell someone about something",
+   "ex": "You will be notified by email.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "delay",
+   "ipa": "/dɪˈleɪ/",
+   "ru": "задержка; задерживать",
+   "def": "(noun) a period when something happens later than planned; (verb) to make something late",
+   "ex": "There was a two-hour delay at the airport.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "chronically online",
+   "ipa": "/ˌkrɒnɪkli ɒnˈlaɪn/",
+   "ru": "«вечно в сети»",
+   "def": "(phrase, informal) spending far too much time on the internet",
+   "ex": "There's nothing else I can do but be chronically online.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "doomscrolling",
+   "ipa": "/ˈduːmskrəʊlɪŋ/",
+   "ru": "думскроллинг",
+   "def": "(noun) continually scrolling through bad or worrying news on your phone",
+   "ex": "Doomscrolling before bed ruins my sleep.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "social media detox",
+   "ipa": "/ˌsəʊʃl ˈmiːdiə ˌdiːtɒks/",
+   "ru": "перерыв от соцсетей",
+   "def": "(noun) a period when you stop using social media",
+   "ex": "We had a social media detox for a week.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "binge-watch",
+   "ipa": "/ˈbɪndʒ wɒtʃ/",
+   "ru": "смотреть запоем",
+   "def": "(verb) to watch many episodes of a series one after another",
+   "ex": "I binge-watched the whole series in two days.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "bed rotting",
+   "ipa": "/ˈbed rɒtɪŋ/",
+   "ru": "«гниение в кровати» (день в кровати)",
+   "def": "(noun, informal) spending a long time in bed doing nothing productive, as a way to rest",
+   "ex": "Sunday was a bed rotting day.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "have some me-time",
+   "ipa": "/ˌhæv səm ˈmiː taɪm/",
+   "ru": "провести время для себя",
+   "def": "(phrase) to spend time alone doing something you enjoy",
+   "ex": "After work I need to have some me-time.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "quality time",
+   "ipa": "/ˌkwɒləti ˈtaɪm/",
+   "ru": "время вместе (качественное)",
+   "def": "(noun) time spent giving someone your full attention",
+   "ex": "We spend some quality time together at the weekend.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "hang out",
+   "ipa": "/ˌhæŋ ˈaʊt/",
+   "ru": "тусоваться, проводить время",
+   "def": "(phrasal verb, informal) to spend time somewhere or with someone",
+   "ex": "I was hanging out with my friends all weekend.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "go out",
+   "ipa": "/ˌɡəʊ ˈaʊt/",
+   "ru": "выходить в свет, гулять",
+   "def": "(phrasal verb) to leave home to go to a social event",
+   "ex": "We go out every Friday night.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "take a stroll",
+   "ipa": "/ˌteɪk ə ˈstrəʊl/",
+   "ru": "прогуляться",
+   "def": "(phrase) to go for a slow relaxed walk; = go for a walk",
+   "ex": "Let's take a stroll in the park.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "head out",
+   "ipa": "/ˌhed ˈaʊt/",
+   "ru": "выходить, отправляться",
+   "def": "(phrasal verb) to leave a place to go somewhere",
+   "ex": "I head out to school at 8.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "pass time",
+   "ipa": "/ˌpɑːs ˈtaɪm/",
+   "ru": "убивать время",
+   "def": "(phrase) to do something to make time go faster",
+   "ex": "At school I just pass time.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "day off",
+   "ipa": "/ˌdeɪ ˈɒf/",
+   "ru": "выходной",
+   "def": "(noun) a day when you do not have to work or study",
+   "ex": "This week started with two days off.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "bank holiday",
+   "ipa": "/ˌbæŋk ˈhɒlədeɪ/",
+   "ru": "государственный праздник (выходной)",
+   "def": "(noun, UK) a public holiday when banks and most businesses are closed",
+   "ex": "Monday is a bank holiday.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "chill",
+   "ipa": "/tʃɪl/",
+   "ru": "расслабленный, спокойный",
+   "def": "(adj, informal) relaxed and calm",
+   "ex": "It was a chill day - we just watched films.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "vibey",
+   "ipa": "/ˈvaɪbi/",
+   "ru": "атмосферный",
+   "def": "(adj, informal) having a strong, attractive atmosphere",
+   "ex": "We found a really vibey café downtown.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "staff",
+   "ipa": "/stɑːf/",
+   "ru": "персонал",
+   "def": "(noun) the people who work for an organisation",
+   "ex": "The staff at the café were very friendly.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "canteen",
+   "ipa": "/kænˈtiːn/",
+   "ru": "столовая",
+   "def": "(noun) a place in a school or office where food is served",
+   "ex": "We have lunch in the school canteen.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "pharmacy",
+   "ipa": "/ˈfɑːməsi/",
+   "ru": "аптека",
+   "def": "(noun) a shop where medicines are sold; = chemist's (UK), drugstore (US)",
+   "ex": "Is there a pharmacy near here?",
+   "tags": "l-daily"
+  },
+  {
+   "word": "burglar",
+   "ipa": "/ˈbɜːɡlə/",
+   "ru": "грабитель, взломщик",
+   "def": "(noun) someone who gets into a building to steal things",
+   "ex": "A burglar broke into our neighbours' house.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "rescue dog",
+   "ipa": "/ˈreskjuː dɒɡ/",
+   "ru": "собака из приюта",
+   "def": "(noun) an animal taken from a shelter to live with a new owner",
+   "ex": "Our rescue dog is the sweetest pet.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "breed",
+   "ipa": "/briːd/",
+   "ru": "порода",
+   "def": "(noun) a particular type of animal",
+   "ex": "What breed is your dog?",
+   "tags": "l-daily"
+  },
+  {
+   "word": "sled",
+   "ipa": "/sled/",
+   "ru": "кататься на санках",
+   "def": "(verb) to ride down a snowy hill on a sledge",
+   "ex": "We went sledding in the park.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "fog",
+   "ipa": "/fɒɡ/",
+   "ru": "туман",
+   "def": "(noun) thick cloud near the ground that is difficult to see through",
+   "ex": "Flights were delayed because of fog.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "smog",
+   "ipa": "/smɒɡ/",
+   "ru": "смог",
+   "def": "(noun) air pollution, a mixture of smoke and fog",
+   "ex": "Beijing often suffers from heavy smog.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "humid",
+   "ipa": "/ˈhjuːmɪd/",
+   "ru": "влажный (о климате)",
+   "def": "(adj) (of air or weather) hot and wet",
+   "ex": "Singapore has a hot, humid climate.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "gloomy",
+   "ipa": "/ˈɡluːmi/",
+   "ru": "мрачный, пасмурный",
+   "def": "(adj) dark and grey; making you feel sad",
+   "ex": "Last week the weather was grey and gloomy.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "dawn",
+   "ipa": "/dɔːn/",
+   "ru": "рассвет",
+   "def": "(noun) the time in the morning when light first appears",
+   "ex": "We left at dawn.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "peace and quiet",
+   "ipa": "/ˌpiːs ənd ˈkwaɪət/",
+   "ru": "тишина и покой",
+   "def": "(phrase) a calm situation without noise or interruptions",
+   "ex": "It's rare to have some peace and quiet at home.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "spill",
+   "ipa": "/spɪl/",
+   "ru": "пролить",
+   "def": "(verb) to accidentally make liquid flow out of its container",
+   "ex": "I accidentally spilled my drink on the keyboard.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "fair",
+   "ipa": "/feə/",
+   "ru": "ярмарка",
+   "def": "(noun) an event where people sell goods or show products",
+   "ex": "We went to a Christmas fair in the city centre.",
+   "tags": "l-daily"
+  },
+  {
+   "word": "meet the criteria",
+   "ipa": "/ˌmiːt ðə kraɪˈtɪəriə/",
+   "ru": "соответствовать критериям",
+   "def": "(phrase) to satisfy the standards that are required",
+   "ex": "It's pretty doable to meet the criteria.",
+   "tags": "l-study"
+  },
+  {
+   "word": "doable",
+   "ipa": "/ˈduːəbl/",
+   "ru": "выполнимый",
+   "def": "(adj, informal) possible to do",
+   "ex": "The task is hard but doable.",
+   "tags": "l-study"
+  },
+  {
+   "word": "take an exam",
+   "ipa": "/ˌteɪk ən ɪɡˈzæm/",
+   "ru": "сдавать (проходить) экзамен",
+   "def": "(phrase) to do an exam; ≠ pass an exam",
+   "ex": "To take an exam is not the same as to pass an exam.",
+   "tags": "l-study"
+  },
+  {
+   "word": "pass an exam",
+   "ipa": "/ˌpɑːs ən ɪɡˈzæm/",
+   "ru": "сдать экзамен (успешно)",
+   "def": "(phrase) to succeed in an exam",
+   "ex": "I hope I'll pass the exam on the first try.",
+   "tags": "l-study"
+  },
+  {
+   "word": "revise",
+   "ipa": "/rɪˈvaɪz/",
+   "ru": "повторять (материал)",
+   "def": "(verb, UK) to study again something you have learned, before an exam",
+   "ex": "I need to revise for my biology test.",
+   "tags": "l-study"
+  },
+  {
+   "word": "revision",
+   "ipa": "/rɪˈvɪʒn/",
+   "ru": "повторение (материала)",
+   "def": "(noun) the process of studying for an exam",
+   "ex": "It was a revision week.",
+   "tags": "l-study"
+  },
+  {
+   "word": "brush up on",
+   "ipa": "/ˌbrʌʃ ˈʌp ɒn/",
+   "ru": "освежить знания",
+   "def": "(phrasal verb) to improve a skill or knowledge you used to have",
+   "ex": "I need to brush up on my French before the trip.",
+   "tags": "l-study"
+  },
+  {
+   "word": "cheat on a test",
+   "ipa": "/ˌtʃiːt ɒn ə ˈtest/",
+   "ru": "списывать на контрольной",
+   "def": "(phrase) to act dishonestly to get a better mark",
+   "ex": "Did you cheat on the test?",
+   "tags": "l-study"
+  },
+  {
+   "word": "cheat sheet",
+   "ipa": "/ˈtʃiːt ʃiːt/",
+   "ru": "шпаргалка",
+   "def": "(noun) a piece of paper with notes, used secretly in an exam",
+   "ex": "I spent two hours making cheat sheets.",
+   "tags": "l-study"
+  },
+  {
+   "word": "carve out time",
+   "ipa": "/ˌkɑːv ˌaʊt ˈtaɪm/",
+   "ru": "выкроить время",
+   "def": "(phrase) to find time for something with effort",
+   "ex": "I carved out two hours to finish the essay.",
+   "tags": "l-study"
+  },
+  {
+   "word": "make silly mistakes",
+   "ipa": "/ˌmeɪk ˌsɪli mɪˈsteɪks/",
+   "ru": "делать глупые ошибки",
+   "def": "(phrase) to make mistakes because you are not careful",
+   "ex": "I always make silly mistakes when I rush.",
+   "tags": "l-study"
+  },
+  {
+   "word": "procrastinate",
+   "ipa": "/prəˈkræstɪneɪt/",
+   "ru": "прокрастинировать, откладывать",
+   "def": "(verb) to keep delaying something that you should do",
+   "ex": "I always procrastinate on my homework until the last minute.",
+   "tags": "l-study"
+  },
+  {
+   "word": "distract",
+   "ipa": "/dɪˈstrækt/",
+   "ru": "отвлекать",
+   "def": "(verb) to take someone's attention away from what they are doing",
+   "ex": "The noise distracted me from my work.",
+   "tags": "l-study"
+  },
+  {
+   "word": "distraction",
+   "ipa": "/dɪˈstrækʃn/",
+   "ru": "отвлекающий фактор",
+   "def": "(noun) something that takes your attention away",
+   "ex": "There are too many distractions at home.",
+   "tags": "l-study"
+  },
+  {
+   "word": "lock in",
+   "ipa": "/ˌlɒk ˈɪn/",
+   "ru": "собраться, сосредоточиться (сленг)",
+   "def": "(phrasal verb, informal) to focus completely on something",
+   "ex": "Exams are next week - time to lock in.",
+   "tags": "l-study"
+  },
+  {
+   "word": "slack off",
+   "ipa": "/ˌslæk ˈɒf/",
+   "ru": "халтурить, расслабиться",
+   "def": "(phrasal verb) to work less hard than usual",
+   "ex": "She's been slacking off at work lately.",
+   "tags": "l-study"
+  },
+  {
+   "word": "slacker",
+   "ipa": "/ˈslækə/",
+   "ru": "бездельник",
+   "def": "(noun) a lazy person who avoids work",
+   "ex": "Don't be a slacker - finish your homework.",
+   "tags": "l-study"
+  },
+  {
+   "word": "laze around",
+   "ipa": "/ˌleɪz əˈraʊnd/",
+   "ru": "бездельничать",
+   "def": "(phrasal verb) to relax and do very little",
+   "ex": "He spent the whole weekend lazing around.",
+   "tags": "l-study"
+  },
+  {
+   "word": "half-ass",
+   "ipa": "/ˈhɑːf ɑːs/",
+   "ru": "делать спустя рукава (груб.)",
+   "def": "(verb, informal, impolite) to do something carelessly with little effort",
+   "ex": "Don't half-ass your homework.",
+   "tags": "l-study"
+  },
+  {
+   "word": "do the bare minimum",
+   "ipa": "/ˌduː ðə ˌbeə ˈmɪnɪməm/",
+   "ru": "делать необходимый минимум",
+   "def": "(phrase) to do only the least amount that is required",
+   "ex": "He always does the bare minimum at work.",
+   "tags": "l-study"
+  },
+  {
+   "word": "enrol in",
+   "ipa": "/ɪnˈrəʊl ɪn/",
+   "ru": "записаться (на курс)",
+   "def": "(verb) to officially join a course or school",
+   "ex": "If you want to enrol in the course, talk to her.",
+   "tags": "l-study"
+  },
+  {
+   "word": "optional subject",
+   "ipa": "/ˌɒpʃənl ˈsʌbdʒɪkt/",
+   "ru": "факультатив",
+   "def": "(noun) a school subject you can choose to study",
+   "ex": "Art is an optional subject at our school.",
+   "tags": "l-study"
+  },
+  {
+   "word": "hybrid schedule",
+   "ipa": "/ˌhaɪbrɪd ˈʃedjuːl/",
+   "ru": "смешанное расписание",
+   "def": "(noun) a timetable that mixes in-person and online classes",
+   "ex": "We have a hybrid schedule at school.",
+   "tags": "l-study"
+  },
+  {
+   "word": "move up to the next grade",
+   "ipa": "/ˌmuːv ʌp tə ðə ˌnekst ˈɡreɪd/",
+   "ru": "перейти в следующий класс",
+   "def": "(phrase) to go into the next year at school",
+   "ex": "I hope I'll move up to the next grade.",
+   "tags": "l-study"
+  },
+  {
+   "word": "A student",
+   "ipa": "/ˈeɪ ˌstjuːdnt/",
+   "ru": "отличник",
+   "def": "(noun) a student who gets the highest marks",
+   "ex": "I was an A student at primary school.",
+   "tags": "l-study"
+  },
+  {
+   "word": "know-it-all",
+   "ipa": "/ˈnəʊ ɪt ɔːl/",
+   "ru": "всезнайка",
+   "def": "(noun) someone who behaves as if they know everything",
+   "ex": "Nobody likes a know-it-all.",
+   "tags": "l-study"
+  },
+  {
+   "word": "tutor",
+   "ipa": "/ˈtjuːtə/",
+   "ru": "репетитор",
+   "def": "(noun) a private teacher",
+   "ex": "I have a maths tutor twice a week.",
+   "tags": "l-study"
+  },
+  {
+   "word": "kindergarten",
+   "ipa": "/ˈkɪndəɡɑːtn/",
+   "ru": "детский сад",
+   "def": "(noun) a school for young children; = nursery school",
+   "ex": "My brother goes to kindergarten.",
+   "tags": "l-study"
+  },
+  {
+   "word": "fluent",
+   "ipa": "/ˈfluːənt/",
+   "ru": "беглый, свободно говорящий",
+   "def": "(adj) able to speak a language easily and well",
+   "ex": "She's fluent in three languages.",
+   "tags": "l-study"
+  },
+  {
+   "word": "fluency",
+   "ipa": "/ˈfluːənsi/",
+   "ru": "беглость",
+   "def": "(noun) the ability to speak a language easily and well",
+   "ex": "Reading every day improves fluency.",
+   "tags": "l-study"
+  },
+  {
+   "word": "native speaker",
+   "ipa": "/ˌneɪtɪv ˈspiːkə/",
+   "ru": "носитель языка",
+   "def": "(noun) someone who learned a language as a child",
+   "ex": "I practise speaking with native speakers online.",
+   "tags": "l-study"
+  },
+  {
+   "word": "filler word",
+   "ipa": "/ˈfɪlə wɜːd/",
+   "ru": "слово-паразит",
+   "def": "(noun) a word like 'like' or 'um' used while thinking what to say",
+   "ex": "Try to avoid filler words in IELTS Speaking.",
+   "tags": "l-study"
+  },
+  {
+   "word": "reach your goals",
+   "ipa": "/ˌriːtʃ jə ˈɡəʊlz/",
+   "ru": "достичь целей",
+   "def": "(phrase) to achieve what you planned",
+   "ex": "Hard work helps you reach your goals.",
+   "tags": "l-study"
+  },
+  {
+   "word": "self-development",
+   "ipa": "/ˌself dɪˈveləpmənt/",
+   "ru": "саморазвитие",
+   "def": "(noun) the process of improving your skills and character",
+   "ex": "Reading is a great tool for self-development.",
+   "tags": "l-study"
+  },
+  {
+   "word": "self-sufficient",
+   "ipa": "/ˌself səˈfɪʃnt/",
+   "ru": "самодостаточный, самостоятельный",
+   "def": "(adj) able to provide for your own needs without help from others",
+   "ex": "After finding a good job, she became completely self-sufficient.",
+   "tags": "l-study"
+  },
+  {
+   "word": "certified",
+   "ipa": "/ˈsɜːtɪfaɪd/",
+   "ru": "сертифицированный",
+   "def": "(adj) officially recognised as having certain qualifications",
+   "ex": "She is a certified accountant.",
+   "tags": "l-study"
+  },
+  {
+   "word": "earn money",
+   "ipa": "/ˌɜːn ˈmʌni/",
+   "ru": "зарабатывать деньги",
+   "def": "(phrase) to get money for work; = make money",
+   "ex": "I want to earn money while studying.",
+   "tags": "l-study"
+  },
+  {
+   "word": "save up for",
+   "ipa": "/ˌseɪv ˈʌp fə/",
+   "ru": "копить на",
+   "def": "(phrasal verb) to keep money to buy something later",
+   "ex": "I'm saving up for a new laptop.",
+   "tags": "l-study"
+  },
+  {
+   "word": "invest in",
+   "ipa": "/ɪnˈvest ɪn/",
+   "ru": "инвестировать в",
+   "def": "(verb) to put money into something to make a profit",
+   "ex": "Which cryptocurrency should I invest in?",
+   "tags": "l-study"
+  },
+  {
+   "word": "property",
+   "ipa": "/ˈprɒpəti/",
+   "ru": "недвижимость; собственность",
+   "def": "(noun) buildings and land; things that belong to someone",
+   "ex": "Property prices keep rising.",
+   "tags": "l-study"
+  },
+  {
+   "word": "pay taxes",
+   "ipa": "/ˌpeɪ ˈtæksɪz/",
+   "ru": "платить налоги",
+   "def": "(phrase) to give money to the government from your income",
+   "ex": "Everyone who works has to pay taxes.",
+   "tags": "l-study"
+  },
+  {
+   "word": "go bankrupt",
+   "ipa": "/ˌɡəʊ ˈbæŋkrʌpt/",
+   "ru": "обанкротиться",
+   "def": "(phrase) to be unable to pay your debts",
+   "ex": "Many small shops went bankrupt during the crisis.",
+   "tags": "l-study"
+  },
+  {
+   "word": "exchange rate",
+   "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+   "ru": "курс валют",
+   "def": "(noun) the value of one currency compared with another; = currency rate",
+   "ex": "The exchange rate changes every day.",
+   "tags": "l-study"
+  },
+  {
+   "word": "charity",
+   "ipa": "/ˈtʃærəti/",
+   "ru": "благотворительность",
+   "def": "(noun) an organisation that helps people in need; giving help to them",
+   "ex": "She donates money to charity every month.",
+   "tags": "l-study"
+  },
+  {
+   "word": "petition",
+   "ipa": "/pəˈtɪʃn/",
+   "ru": "петиция",
+   "def": "(noun) a formal written request signed by many people",
+   "ex": "She was asked to sign a petition against the new road.",
+   "tags": "l-study"
+  },
+  {
+   "word": "advertising",
+   "ipa": "/ˈædvətaɪzɪŋ/",
+   "ru": "реклама (сфера)",
+   "def": "(noun) the business of telling people about products to make them buy them",
+   "ex": "Advertising is a very powerful tool.",
+   "tags": "l-study"
+  },
+  {
+   "word": "advert",
+   "ipa": "/ˈædvɜːt/",
+   "ru": "рекламное объявление",
+   "def": "(noun) an advertisement; = ad",
+   "ex": "There are ads everywhere you go.",
+   "tags": "l-study"
+  },
+  {
+   "word": "influence",
+   "ipa": "/ˈɪnfluəns/",
+   "ru": "влиять; влияние",
+   "def": "(verb) to affect how someone thinks or behaves; (noun) the power to do this",
+   "ex": "Advertising has a strong influence on children.",
+   "tags": "l-study"
+  },
+  {
+   "word": "values",
+   "ipa": "/ˈvæljuːz/",
+   "ru": "ценности",
+   "def": "(noun, plural) beliefs about what is right and important",
+   "ex": "Family values are important to me.",
+   "tags": "l-study"
+  },
+  {
+   "word": "valuable",
+   "ipa": "/ˈvæljuəbl/",
+   "ru": "ценный",
+   "def": "(adj) worth a lot of money or very useful",
+   "ex": "Experience is more valuable than money.",
+   "tags": "l-study"
+  },
+  {
+   "word": "arrangements",
+   "ipa": "/əˈreɪndʒmənts/",
+   "ru": "договорённости, приготовления",
+   "def": "(noun) plans or preparations for something",
+   "ex": "We made arrangements to meet on Friday.",
+   "tags": "l-study"
+  },
+  {
+   "word": "intention",
+   "ipa": "/ɪnˈtenʃn/",
+   "ru": "намерение",
+   "def": "(noun) something you plan to do",
+   "ex": "I have no intention of giving up.",
+   "tags": "l-study"
+  },
+  {
+   "word": "resolution",
+   "ipa": "/ˌrezəˈluːʃn/",
+   "ru": "решение, (новогоднее) обещание",
+   "def": "(noun) a promise to yourself to do or stop doing something",
+   "ex": "My New Year's resolution is to read more.",
+   "tags": "l-study"
+  },
+  {
+   "word": "participate in",
+   "ipa": "/pɑːˈtɪsɪpeɪt ɪn/",
+   "ru": "участвовать в",
+   "def": "(verb) to take part in an activity",
+   "ex": "All students must participate in the game.",
+   "tags": "l-study"
+  },
+  {
+   "word": "quit",
+   "ipa": "/kwɪt/",
+   "ru": "бросить; уволиться",
+   "def": "(verb) to stop doing something or leave a job",
+   "ex": "She quit her job to travel.",
+   "tags": "l-study"
+  },
+  {
+   "word": "forbid",
+   "ipa": "/fəˈbɪd/",
+   "ru": "запрещать",
+   "def": "(verb) to order someone not to do something",
+   "ex": "Phones are forbidden during lessons.",
+   "tags": "l-study"
+  },
+  {
+   "word": "accept",
+   "ipa": "/əkˈsept/",
+   "ru": "принимать, соглашаться",
+   "def": "(verb) to agree to take something, or to consider something as satisfactory or true",
+   "ex": "She accepted the job offer.",
+   "tags": "l-study"
+  },
+  {
+   "word": "represent",
+   "ipa": "/ˌreprɪˈzent/",
+   "ru": "представлять",
+   "def": "(verb) to speak or act for someone; to be a sign of something",
+   "ex": "The dove represents peace.",
+   "tags": "l-study"
+  },
+  {
+   "word": "replace with",
+   "ipa": "/rɪˈpleɪs wɪð/",
+   "ru": "заменить на",
+   "def": "(verb) to put something new in place of something else",
+   "ex": "We replaced the old desk with a new one.",
+   "tags": "l-study"
+  },
+  {
+   "word": "come to the conclusion",
+   "ipa": "/ˌkʌm tə ðə kənˈkluːʒn/",
+   "ru": "прийти к выводу",
+   "def": "(phrase) to decide something after thinking about it",
+   "ex": "We came to the conclusion that I need to fix my diet.",
+   "tags": "l-study"
+  },
+  {
+   "word": "statement",
+   "ipa": "/ˈsteɪtmənt/",
+   "ru": "утверждение, заявление",
+   "def": "(noun) something that someone says or writes officially",
+   "ex": "I agree with this statement.",
+   "tags": "l-study"
+  },
+  {
+   "word": "affirmation",
+   "ipa": "/ˌæfəˈmeɪʃn/",
+   "ru": "аффирмация, подтверждение",
+   "def": "(noun) a statement or sign that something is true; a positive statement you repeat to yourself",
+   "ex": "She repeats positive affirmations every morning.",
+   "tags": "l-study"
+  },
+  {
+   "word": "figure out",
+   "ipa": "/ˌfɪɡər ˈaʊt/",
+   "ru": "разобраться, понять",
+   "def": "(phrasal verb) to understand or solve something",
+   "ex": "I can't figure out how this works.",
+   "tags": "l-study"
+  },
+  {
+   "word": "find out",
+   "ipa": "/ˌfaɪnd ˈaʊt/",
+   "ru": "узнать, выяснить",
+   "def": "(phrasal verb) to get information about something",
+   "ex": "I accidentally found out about the test two days ago.",
+   "tags": "l-study"
+  },
+  {
+   "word": "come up with",
+   "ipa": "/ˌkʌm ˈʌp wɪð/",
+   "ru": "придумать",
+   "def": "(phrasal verb) to think of an idea, plan or story",
+   "ex": "Coming up with ideas for essays isn't easy.",
+   "tags": "l-study"
+  },
+  {
+   "word": "make up",
+   "ipa": "/ˌmeɪk ˈʌp/",
+   "ru": "выдумать, сочинить",
+   "def": "(phrasal verb) to invent a story or excuse",
+   "ex": "He made up an excuse for being late.",
+   "tags": "l-study"
+  },
+  {
+   "word": "end up",
+   "ipa": "/ˌend ˈʌp/",
+   "ru": "в итоге оказаться",
+   "def": "(phrasal verb) to finally be in a situation you did not plan",
+   "ex": "Students who skip classes often end up with poor marks.",
+   "tags": "l-study"
+  },
+  {
+   "word": "catch up with",
+   "ipa": "/ˌkætʃ ˈʌp wɪð/",
+   "ru": "нагнать, наверстать",
+   "def": "(phrasal verb) to reach the same level as someone or something",
+   "ex": "I need to catch up with everything I missed.",
+   "tags": "l-study"
+  },
+  {
+   "word": "show off",
+   "ipa": "/ˌʃəʊ ˈɒf/",
+   "ru": "хвастаться, красоваться",
+   "def": "(phrasal verb) to try to make people admire you",
+   "ex": "He's always showing off his new phone.",
+   "tags": "l-study"
+  },
+  {
+   "word": "complain about",
+   "ipa": "/kəmˈpleɪn əˌbaʊt/",
+   "ru": "жаловаться на",
+   "def": "(verb) to say that you are not satisfied with something",
+   "ex": "Our neighbour always complains about the noise.",
+   "tags": "l-study"
+  },
+  {
+   "word": "apologise for",
+   "ipa": "/əˈpɒlədʒaɪz fə/",
+   "ru": "извиняться за",
+   "def": "(verb) to say you are sorry for something",
+   "ex": "I need to apologise for not doing my homework.",
+   "tags": "l-study"
+  },
+  {
+   "word": "argue with",
+   "ipa": "/ˈɑːɡjuː wɪð/",
+   "ru": "спорить, ссориться с",
+   "def": "(verb) to disagree with someone, often angrily",
+   "ex": "I often argue with my brother.",
+   "tags": "l-study"
+  },
+  {
+   "word": "exaggerate",
+   "ipa": "/ɪɡˈzædʒəreɪt/",
+   "ru": "преувеличивать",
+   "def": "(verb) to describe something as bigger, better or worse than it really is",
+   "ex": "You're exaggerating - it wasn't that bad!",
+   "tags": "l-study"
+  },
+  {
+   "word": "stare at",
+   "ipa": "/ˈsteər æt/",
+   "ru": "пристально смотреть, пялиться",
+   "def": "(verb) to look at someone or something for a long time",
+   "ex": "Why are you staring at me?",
+   "tags": "l-study"
+  },
+  {
+   "word": "kidnap",
+   "ipa": "/ˈkɪdnæp/",
+   "ru": "похищать (человека)",
+   "def": "(verb) to take someone away illegally and keep them prisoner",
+   "ex": "The film is about a child who was kidnapped.",
+   "tags": "l-study"
+  },
+  {
+   "word": "self-confident",
+   "ipa": "/ˌself ˈkɒnfɪdənt/",
+   "ru": "уверенный в себе",
+   "def": "(adj) sure of your abilities",
+   "ex": "She feels confident when she speaks English.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "people pleaser",
+   "ipa": "/ˈpiːpl ˌpliːzə/",
+   "ru": "человек, который всем угождает",
+   "def": "(noun) someone who always puts others' needs first because they want approval",
+   "ex": "I used to be a people pleaser, but not any more.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "shy",
+   "ipa": "/ʃaɪ/",
+   "ru": "застенчивый",
+   "def": "(adj) nervous and uncomfortable with other people",
+   "ex": "He's too shy to speak in class.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "talkative",
+   "ipa": "/ˈtɔːkətɪv/",
+   "ru": "разговорчивый",
+   "def": "(adj) liking to talk a lot",
+   "ex": "My little sister is very talkative.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "introvert",
+   "ipa": "/ˈɪntrəvɜːt/",
+   "ru": "интроверт",
+   "def": "(noun) a quiet person who prefers to spend time alone",
+   "ex": "As an introvert, I need time alone to recharge.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "extrovert",
+   "ipa": "/ˈekstrəvɜːt/",
+   "ru": "экстраверт",
+   "def": "(noun) a lively, confident person who enjoys being with others",
+   "ex": "Extroverts get energy from other people.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "well-mannered",
+   "ipa": "/ˌwel ˈmænəd/",
+   "ru": "воспитанный",
+   "def": "(adj) polite and behaving well",
+   "ex": "Their children are very well-mannered.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "rude",
+   "ipa": "/ruːd/",
+   "ru": "грубый",
+   "def": "(adj) not polite",
+   "ex": "It's rude to interrupt people.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "straightforward",
+   "ipa": "/ˌstreɪtˈfɔːwəd/",
+   "ru": "прямолинейный; простой",
+   "def": "(adj) honest and direct; easy to understand",
+   "ex": "There's a fine line between being honest and too straightforward.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "dishonest",
+   "ipa": "/dɪsˈɒnɪst/",
+   "ru": "нечестный",
+   "def": "(adj) not honest",
+   "ex": "It's dishonest to copy someone else's work.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "genuine",
+   "ipa": "/ˈdʒenjuɪn/",
+   "ru": "настоящий, искренний",
+   "def": "(adj) real and sincere",
+   "ex": "She showed genuine interest in my project.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "greedy",
+   "ipa": "/ˈɡriːdi/",
+   "ru": "жадный",
+   "def": "(adj) wanting more money, food or things than you need",
+   "ex": "Don't be greedy - share the sweets.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "selfish",
+   "ipa": "/ˈselfɪʃ/",
+   "ru": "эгоистичный",
+   "def": "(adj) caring only about yourself",
+   "ex": "It was selfish of him not to help.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "caring",
+   "ipa": "/ˈkeərɪŋ/",
+   "ru": "заботливый",
+   "def": "(adj) kind and helpful to others",
+   "ex": "She's a very caring older sister.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "mature",
+   "ipa": "/məˈtʃʊə/",
+   "ru": "зрелый, взрослый",
+   "def": "(adj) behaving in a sensible adult way",
+   "ex": "He's very mature for his age.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "night owl",
+   "ipa": "/ˈnaɪt aʊl/",
+   "ru": "сова (о человеке)",
+   "def": "(noun) someone who likes to stay up late",
+   "ex": "You're a night owl, not an early bird.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "early bird",
+   "ipa": "/ˈɜːli bɜːd/",
+   "ru": "жаворонок (о человеке)",
+   "def": "(noun) someone who gets up early",
+   "ex": "Early birds often feel most productive in the morning.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "picturesque",
+   "ipa": "/ˌpɪktʃəˈresk/",
+   "ru": "живописный",
+   "def": "(adj) visually charming, like a picture or painting",
+   "ex": "We walked through the picturesque streets of the old town.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "rolling hills",
+   "ipa": "/ˌrəʊlɪŋ ˈhɪlz/",
+   "ru": "холмистая местность",
+   "def": "(noun) a landscape of low, gently rising and falling hills",
+   "ex": "The road passes through rolling hills and farmland.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "vibrant",
+   "ipa": "/ˈvaɪbrənt/",
+   "ru": "яркий, оживлённый",
+   "def": "(adj) full of energy and life; = lively",
+   "ex": "The city has a vibrant atmosphere at night.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "landscape",
+   "ipa": "/ˈlændskeɪp/",
+   "ru": "пейзаж, ландшафт",
+   "def": "(noun) everything you can see in a large area of land",
+   "ex": "The landscape around the lake is stunning.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "terrain",
+   "ipa": "/təˈreɪn/",
+   "ru": "рельеф, местность",
+   "def": "(noun) an area of land, especially its physical features",
+   "ex": "The bike is designed for rough terrain.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "settlement",
+   "ipa": "/ˈsetlmənt/",
+   "ru": "населённый пункт, поселение",
+   "def": "(noun) a place where people live, such as a village or town",
+   "ex": "The map shows all the settlements in the region.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "luxurious",
+   "ipa": "/lʌɡˈʒʊəriəs/",
+   "ru": "роскошный",
+   "def": "(adj) very comfortable and expensive",
+   "ex": "They stayed in a luxurious hotel.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "luxury",
+   "ipa": "/ˈlʌkʃəri/",
+   "ru": "роскошь",
+   "def": "(noun) great comfort that costs a lot of money; something pleasant but not necessary",
+   "ex": "For students, a taxi is a luxury.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "mayor",
+   "ipa": "/meə/",
+   "ru": "мэр",
+   "def": "(noun) the elected head of a town or city",
+   "ex": "The mayor opened the new library.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "foreigner",
+   "ipa": "/ˈfɒrənə/",
+   "ru": "иностранец",
+   "def": "(noun) a person from another country",
+   "ex": "Many foreigners come here to study.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "superstition",
+   "ipa": "/ˌsuːpəˈstɪʃn/",
+   "ru": "суеверие",
+   "def": "(noun) a belief that some objects or actions are lucky or unlucky",
+   "ex": "It's a superstition that black cats bring bad luck.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "belief",
+   "ipa": "/bɪˈliːf/",
+   "ru": "убеждение, вера",
+   "def": "(noun) a feeling that something is true or exists",
+   "ex": "People need something to believe in.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "unpredictable",
+   "ipa": "/ˌʌnprɪˈdɪktəbl/",
+   "ru": "непредсказуемый",
+   "def": "(adj) changing so much that you cannot know what will happen",
+   "ex": "The weather here is completely unpredictable.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "pointless",
+   "ipa": "/ˈpɔɪntləs/",
+   "ru": "бессмысленный",
+   "def": "(adj) having no purpose; = meaningless",
+   "ex": "It's pointless to argue with him.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "engaging",
+   "ipa": "/ɪnˈɡeɪdʒɪŋ/",
+   "ru": "увлекательный",
+   "def": "(adj) interesting and attractive",
+   "ex": "My favourite author writes such engaging stories.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "essential",
+   "ipa": "/ɪˈsenʃl/",
+   "ru": "необходимый, крайне важный",
+   "def": "(adj) extremely important; = crucial",
+   "ex": "Drinking water is essential.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "urgent",
+   "ipa": "/ˈɜːdʒənt/",
+   "ru": "срочный",
+   "def": "(adj) needing attention immediately",
+   "ex": "I have an urgent message for you.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "emergency",
+   "ipa": "/ɪˈmɜːdʒənsi/",
+   "ru": "чрезвычайная ситуация",
+   "def": "(noun) a dangerous situation that needs immediate action",
+   "ex": "In an emergency, call 112.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "rare",
+   "ipa": "/reə/",
+   "ru": "редкий",
+   "def": "(adj) not happening or seen very often",
+   "ex": "It's rare to have some peace and quiet.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "accidental",
+   "ipa": "/ˌæksɪˈdentl/",
+   "ru": "случайный",
+   "def": "(adj) happening by chance, not planned",
+   "ex": "It was an accident! It was totally accidental!",
+   "tags": "l-desc"
+  },
+  {
+   "word": "unfair",
+   "ipa": "/ʌnˈfeə/",
+   "ru": "несправедливый",
+   "def": "(adj) not treating people equally",
+   "ex": "It's unfair that he got a better mark for the same work.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "integral part",
+   "ipa": "/ˌɪntɪɡrəl ˈpɑːt/",
+   "ru": "неотъемлемая часть",
+   "def": "(noun phrase) a necessary and important part of something",
+   "ex": "Sport is an integral part of my life.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "tendency",
+   "ipa": "/ˈtendənsi/",
+   "ru": "склонность, тенденция",
+   "def": "(noun) a habit of behaving in a particular way",
+   "ex": "I have a tendency to talk too much when I'm nervous.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "opportunity",
+   "ipa": "/ˌɒpəˈtjuːnəti/",
+   "ru": "возможность",
+   "def": "(noun) a good chance to do something",
+   "ex": "Studying abroad is a great opportunity.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "lack",
+   "ipa": "/læk/",
+   "ru": "нехватка; не хватать",
+   "def": "(noun) a state of not having enough of something; (verb) to not have enough of something",
+   "ex": "He lacks emotional intelligence.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "survive",
+   "ipa": "/səˈvaɪv/",
+   "ru": "выжить, пережить",
+   "def": "(verb) to continue to live or exist after a dangerous or difficult situation",
+   "ex": "Only a few plants can survive in the desert.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "worship",
+   "ipa": "/ˈwɜːʃɪp/",
+   "ru": "поклоняться; обожать",
+   "def": "(verb) to show deep love and respect for a god, person or thing; to value something too much",
+   "ex": "If a person worships money, making money is the most important thing in their life.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "be determined to",
+   "ipa": "/biː dɪˈtɜːmɪnd tə/",
+   "ru": "быть полным решимости",
+   "def": "(phrase) to have made a firm decision and not let anything stop you",
+   "ex": "She is determined to pass her driving test this time.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "be surrounded by",
+   "ipa": "/biː səˈraʊndɪd baɪ/",
+   "ru": "быть окружённым",
+   "def": "(phrase) to have people or things on all sides",
+   "ex": "The old house is surrounded by tall trees.",
+   "tags": "l-desc"
+  },
+  {
+   "word": "not a walk in the park",
+   "ipa": "/nɒt ə ˌwɔːk ɪn ðə ˈpɑːk/",
+   "ru": "непростое дело",
+   "def": "(idiom) not easy",
+   "ex": "Writing an essay in 40 minutes is not a walk in the park.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "have trouble doing",
+   "ipa": "/ˌhæv ˈtrʌbl ˌduːɪŋ/",
+   "ru": "с трудом делать что-то",
+   "def": "(phrase) to find something difficult to do",
+   "ex": "I usually have trouble coming up with ideas.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "break a leg",
+   "ipa": "/ˌbreɪk ə ˈleɡ/",
+   "ru": "ни пуха ни пера, удачи",
+   "def": "(idiom) used to wish someone good luck, especially before a performance",
+   "ex": "Break a leg in your exam tomorrow!",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "fingers crossed",
+   "ipa": "/ˌfɪŋɡəz ˈkrɒst/",
+   "ru": "скрестим пальцы",
+   "def": "(idiom) used to say you hope something will happen",
+   "ex": "Fingers crossed I'll pass!",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "it's not rocket science",
+   "ipa": "/ɪts nɒt ˈrɒkɪt ˌsaɪəns/",
+   "ru": "это не бином Ньютона",
+   "def": "(idiom) used to say that something is not difficult to understand",
+   "ex": "Cooking pasta is not rocket science.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "think on your feet",
+   "ipa": "/ˌθɪŋk ɒn jə ˈfiːt/",
+   "ru": "быстро соображать, импровизировать",
+   "def": "(idiom) to react quickly and well without preparing",
+   "ex": "In IELTS Speaking you need to think on your feet.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "go with the flow",
+   "ipa": "/ˌɡəʊ wɪð ðə ˈfləʊ/",
+   "ru": "плыть по течению",
+   "def": "(idiom) to relax and accept things as they happen",
+   "ex": "I don't make plans - I just go with the flow.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "have a blast",
+   "ipa": "/ˌhæv ə ˈblɑːst/",
+   "ru": "отлично провести время",
+   "def": "(idiom, informal) to have a very enjoyable time",
+   "ex": "We had a blast at the concert!",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "mean the world to",
+   "ipa": "/ˌmiːn ðə ˈwɜːld tə/",
+   "ru": "значить очень много для",
+   "def": "(idiom) to be extremely important to someone",
+   "ex": "Your support means the world to me.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "run in the family",
+   "ipa": "/ˌrʌn ɪn ðə ˈfæmli/",
+   "ru": "передаваться по наследству (в семье)",
+   "def": "(idiom) to be common among members of a family",
+   "ex": "Good looks run in the family.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "a fine line between",
+   "ipa": "/ə ˌfaɪn ˈlaɪn bɪˌtwiːn/",
+   "ru": "тонкая грань между",
+   "def": "(idiom) a very small difference between two things",
+   "ex": "There's a fine line between confidence and arrogance.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "open many doors",
+   "ipa": "/ˌəʊpən ˌmeni ˈdɔːz/",
+   "ru": "открывать много дверей",
+   "def": "(idiom) to create opportunities",
+   "ex": "Speaking English opens many doors.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "dive deeper",
+   "ipa": "/ˌdaɪv ˈdiːpə/",
+   "ru": "углубиться (в тему)",
+   "def": "(phrase) to study or discuss something in more detail",
+   "ex": "Let's dive deeper into this topic.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "everything is relative",
+   "ipa": "/ˌevriθɪŋ ɪz ˈrelətɪv/",
+   "ru": "всё относительно",
+   "def": "(phrase) things can only be judged in comparison with other things",
+   "ex": "Is it expensive? Well, everything is relative.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "there's no point in",
+   "ipa": "/ðeəz ˌnəʊ ˈpɔɪnt ɪn/",
+   "ru": "нет смысла в",
+   "def": "(phrase) it is useless to do something",
+   "ex": "There's no point in worrying about it now.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "no matter what",
+   "ipa": "/ˌnəʊ ˌmætə ˈwɒt/",
+   "ru": "несмотря ни на что",
+   "def": "(phrase) whatever happens",
+   "ex": "I'll finish this course no matter what.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "just in case",
+   "ipa": "/ˌdʒʌst ɪn ˈkeɪs/",
+   "ru": "на всякий случай",
+   "def": "(phrase) because something might happen",
+   "ex": "Take an umbrella just in case.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "for a change",
+   "ipa": "/fər ə ˈtʃeɪndʒ/",
+   "ru": "для разнообразия",
+   "def": "(phrase) in order to do something different",
+   "ex": "Let's eat out for a change.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "once in a while",
+   "ipa": "/ˌwʌns ɪn ə ˈwaɪl/",
+   "ru": "время от времени, изредка",
+   "def": "(phrase) sometimes, but not often; = occasionally",
+   "ex": "I go to the cinema once in a while.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "at all times",
+   "ipa": "/ət ˌɔːl ˈtaɪmz/",
+   "ru": "всегда, постоянно",
+   "def": "(phrase) always",
+   "ex": "Keep your passport with you at all times.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "so far",
+   "ipa": "/ˌsəʊ ˈfɑː/",
+   "ru": "пока что, до сих пор",
+   "def": "(phrase) up to this point in time",
+   "ex": "I have read three chapters so far.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "on average",
+   "ipa": "/ɒn ˈævərɪdʒ/",
+   "ru": "в среднем",
+   "def": "(phrase) usually; as a typical amount",
+   "ex": "On average, I sleep seven hours a night.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "as a result",
+   "ipa": "/æz ə rɪˈzʌlt/",
+   "ru": "в результате",
+   "def": "(phrase) because of something",
+   "ex": "I didn't revise, and as a result I failed.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "on purpose",
+   "ipa": "/ɒn ˈpɜːpəs/",
+   "ru": "нарочно, намеренно",
+   "def": "(phrase) intentionally",
+   "ex": "I didn't do it on purpose!",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "unintentionally",
+   "ipa": "/ˌʌnɪnˈtenʃənəli/",
+   "ru": "ненамеренно",
+   "def": "(adv) not on purpose",
+   "ex": "I unintentionally hurt her feelings.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "vice versa",
+   "ipa": "/ˌvaɪs ˈvɜːsə/",
+   "ru": "наоборот",
+   "def": "(phrase) the other way round",
+   "ex": "I help him with English and vice versa.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "as soon as",
+   "ipa": "/əz ˈsuːn əz/",
+   "ru": "как только",
+   "def": "(conjunction) immediately when",
+   "ex": "Call me as soon as you arrive.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "in a row",
+   "ipa": "/ɪn ə ˈrəʊ/",
+   "ru": "подряд",
+   "def": "(phrase) one after another",
+   "ex": "He has 13 students in a row.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "the rest of",
+   "ipa": "/ðə ˈrest əv/",
+   "ru": "остальные, остаток",
+   "def": "(phrase) what remains of something",
+   "ex": "I only like three kinds of sushi - the rest are not very tasty.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "somehow",
+   "ipa": "/ˈsʌmhaʊ/",
+   "ru": "как-то, каким-то образом",
+   "def": "(adv) in a way that you do not know or understand",
+   "ex": "Somehow, I managed to finish on time.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "approximately",
+   "ipa": "/əˈprɒksɪmətli/",
+   "ru": "примерно",
+   "def": "(adv) close to an exact number but not exactly",
+   "ex": "The trip takes approximately three hours.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "definitely",
+   "ipa": "/ˈdefɪnətli/",
+   "ru": "определённо, точно",
+   "def": "(adv) without any doubt",
+   "ex": "I'll definitely be there.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "literally",
+   "ipa": "/ˈlɪtərəli/",
+   "ru": "буквально",
+   "def": "(adv) in the exact meaning of the words; (informal) used for emphasis",
+   "ex": "She's literally rotting in bed.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "actually",
+   "ipa": "/ˈæktʃuəli/",
+   "ru": "вообще-то, на самом деле",
+   "def": "(adv) in fact; used to correct someone or add surprising information",
+   "ex": "Actually, I've never been to London.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "especially",
+   "ipa": "/ɪˈspeʃəli/",
+   "ru": "особенно",
+   "def": "(adv) more than usual; particularly",
+   "ex": "I love fruit, especially mangoes.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "pretty much",
+   "ipa": "/ˌprɪti ˈmʌtʃ/",
+   "ru": "практически, почти",
+   "def": "(phrase, informal) almost completely",
+   "ex": "I hung out with friends pretty much every day.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "low-key",
+   "ipa": "/ˌləʊ ˈkiː/",
+   "ru": "слегка, неявно; скромный",
+   "def": "(adj/adv, informal) not obvious; quiet and relaxed",
+   "ex": "The interior design was low-key Japanese.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "manage to",
+   "ipa": "/ˈmænɪdʒ tə/",
+   "ru": "суметь, удаться",
+   "def": "(verb) to succeed in doing something difficult",
+   "ex": "I managed to improve my marks this year.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "be used to",
+   "ipa": "/biː ˈjuːst tə/",
+   "ru": "привыкнуть к",
+   "def": "(phrase) to be familiar with something so it no longer seems strange",
+   "ex": "I'm used to getting up early.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "look forward to",
+   "ipa": "/ˌlʊk ˈfɔːwəd tə/",
+   "ru": "с нетерпением ждать",
+   "def": "(phrasal verb) to feel happy about something that will happen",
+   "ex": "I'm really looking forward to our trip.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "take a risk",
+   "ipa": "/ˌteɪk ə ˈrɪsk/",
+   "ru": "рисковать",
+   "def": "(phrase) to do something that could have a bad result",
+   "ex": "I don't like taking risks.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "make a guess",
+   "ipa": "/ˌmeɪk ə ˈɡes/",
+   "ru": "предположить, догадаться",
+   "def": "(phrase) to give an answer without being sure",
+   "ex": "If you don't know, make a guess.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "I don't mind",
+   "ipa": "/aɪ ˌdəʊnt ˈmaɪnd/",
+   "ru": "я не против; мне всё равно",
+   "def": "(phrase) used to say something is fine with you",
+   "ex": "\"Which film shall we watch?\" - \"I don't mind.\"",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "I bet",
+   "ipa": "/aɪ ˈbet/",
+   "ru": "бьюсь об заклад, держу пари",
+   "def": "(phrase) used to say you are sure something is true",
+   "ex": "I bet you'll pass the exam easily.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "it's a bop",
+   "ipa": "/ɪts ə ˈbɒp/",
+   "ru": "это хит (песня)",
+   "def": "(phrase, informal) a pop song everyone wants to dance to",
+   "ex": "This new song is such a bop!",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "stand for",
+   "ipa": "/ˈstænd fə/",
+   "ru": "означать (об аббревиатуре)",
+   "def": "(phrasal verb) to be a short form of something",
+   "ex": "What does VR stand for? It stands for virtual reality.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "take a call",
+   "ipa": "/ˌteɪk ə ˈkɔːl/",
+   "ru": "ответить на звонок",
+   "def": "(phrase) to answer a phone call",
+   "ex": "Sorry, I need to take this call.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "prefer quality over quantity",
+   "ipa": "/prɪˌfɜː ˈkwɒləti ˌəʊvə ˈkwɒntəti/",
+   "ru": "качество важнее количества",
+   "def": "(phrase) to think it is better to have fewer good things than many bad ones",
+   "ex": "When buying clothes, I prefer quality over quantity.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "read for pleasure",
+   "ipa": "/ˌriːd fə ˈpleʒə/",
+   "ru": "читать для удовольствия",
+   "def": "(phrase) to read because you enjoy it, not for study",
+   "ex": "I try to read for pleasure every evening.",
+   "tags": "l-phrase"
+  },
+  {
+   "word": "what a nightmare",
+   "ipa": "/ˌwɒt ə ˈnaɪtmeə/",
+   "ru": "какой кошмар",
+   "def": "(phrase) used about a very unpleasant situation",
+   "ex": "I lost my keys and my phone - what a nightmare!",
+   "tags": "l-phrase"
+  }
+ ]
+}

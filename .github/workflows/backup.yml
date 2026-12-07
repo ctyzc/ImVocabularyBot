@@ -1,0 +1,43 @@
+name: Backup database
+
+# Каждый день сохраняет всю базу в backups/db.json и коммитит в репозиторий.
+# История git = снимок базы за каждый день, навсегда.
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: backup
+
+jobs:
+  backup:
+    # Запускается, только если в Settings → Variables задана переменная DEPLOY = 1
+    if: vars.DEPLOY == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download backup from worker
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
+        run: |
+          curl -fsS --retry 3 -H "Authorization: Bearer ${BACKUP_TOKEN}" "${APP_URL%/}/api/backup" -o /tmp/db.json
+          # Не перезаписываем хороший бэкап мусором: проверяем, что это настоящий дамп
+          jq -e '.version == 1 and (.tables.cards | type == "array") and (.tables.review_log | type == "array")' /tmp/db.json > /dev/null
+          mkdir -p backups
+          # Сортируем ключи, чтобы git хранил компактные диффы; дата выгрузки — отдельно
+          jq -S 'del(.exported_at)' /tmp/db.json > backups/db.json
+          jq -r '"cards: \(.tables.cards|length), reviews: \(.tables.review_log|length), users: \(.tables.users|length)"' /tmp/db.json
+
+      - name: Commit
+        run: |
+          git config user.name "backup-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backups/db.json
+          if git diff --cached --quiet; then echo "Без изменений"; exit 0; fi
+          git commit -m "backup: $(date -u +%F)"
+          git push
